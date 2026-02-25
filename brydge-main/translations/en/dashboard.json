@@ -1,0 +1,33 @@
+{
+  "dashboard": {
+    "sidebar": {
+      "overview": "Overview",
+      "payment": "Payments",
+      "wallets": "Wallets",
+      "invoices": "Invoices",
+      "customers": "Customers",
+      "vendors": "Vendors",
+      "dealroom": {
+        "title": "Dealroom",
+        "buy": "Buy",
+        "sell": "Sell"
+      },
+      "trade_finance": "Trade Finance"
+    },
+    "quick_actions": {
+      "label": "Quick actions",
+      "send_money": "Send money",
+      "fund_account": "Fund account",
+      "create_invoice": "Create invoice",
+      "add_customer": "Add customer"
+    },
+    "user_nav": {
+      "id": "ID",
+      "personal_settings": "Personal settings",
+      "business_settings": "Business settings",
+      "signout": "Sign out",
+      "plan": "Plan",
+      "compliance": "Compliance/Business verification"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "customerName": "John Doe",
+    "amount": 9020424
+  },
+  {
+    "customerName": "Jane Doe",
+    "amount": 5839492
+  },
+  {
+    "customerName": "Peter Ikechukwu",
+    "amount": 0
+  },
+  {
+    "customerName": "John Simon",
+    "amount": 8284874
+  },
+  {
+    "customerName": "Anne Dior",
+    "amount": 298492
+  }
+]

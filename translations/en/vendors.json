@@ -1,0 +1,257 @@
+{
+  "vendors": {
+    "title": "Vendors",
+    "add_vendor_btn": "Add vendor",
+    "table": {
+      "columns": {
+        "name": "Name",
+        "email": "Email",
+        "country": "Country",
+        "created": "Date created"
+      },
+      "empty": {
+        "title": "No vendor",
+        "description": "Click the button below to add your first vendor",
+        "button": "Add vendor"
+      }
+    },
+    "add_vendor": {
+      "title": "Add vendor",
+      "form": {
+        "vendor_details": "Vendor details",
+        "account_details": "Account details",
+        "vendor_types": {
+          "individual": "Individual",
+          "corporate": "Corporate"
+        },
+        "fields": {
+          "name": {
+            "label": "Name",
+            "placeholder": "Enter the business name"
+          },
+          "first_name": {
+            "label": "First name",
+            "placeholder": "Enter first name"
+          },
+          "last_name": {
+            "label": "Last name",
+            "placeholder": "Enter last name"
+          },
+          "email": {
+            "label": "Email",
+            "placeholder": "Enter email"
+          },
+          "street": {
+            "label": "Street (Optional)",
+            "placeholder": "Enter street"
+          },
+          "city": {
+            "label": "City (Optional)",
+            "placeholder": "Enter city"
+          },
+          "state": {
+            "label": "State (Optional)",
+            "placeholder": "Enter state"
+          },
+          "zip_code": {
+            "label": "Zip code (Optional)",
+            "placeholder": "Enter zip code"
+          },
+          "bank_name": {
+            "label": "Bank name",
+            "select_placeholder": "Select bank name",
+            "placeholder": "Enter bank name"
+          },
+          "account_number": {
+            "label": "Account number",
+            "placeholder": "Enter account number"
+          },
+          "payment_method": {
+            "label": "Payment method",
+            "placeholder": "Select payment method"
+          },
+          "country": {
+            "label": "Country",
+            "placeholder": "Select country"
+          },
+          "currency": {
+            "label": "Currency",
+            "placeholder": "Select currency"
+          },
+          "account_name": {
+            "label": "Account name",
+            "placeholder": "Enter account name"
+          },
+          "bank_branch": {
+            "label": "Bank branch",
+            "placeholder": "Enter bank branch"
+          },
+          "iban": {
+            "label": "IBAN",
+            "placeholder": "Enter IBAN"
+          },
+          "momo_receiver": {
+            "label": "Receiver's mobile number"
+          },
+          "swift_code": {
+            "label": "Swift code",
+            "placeholder": "Enter swift code"
+          },
+          "bic_code": {
+            "label": "BIC code",
+            "placeholder": "Enter BIC code"
+          },
+          "mobile_money_operator": {
+            "label": "Mobile money operator",
+            "placeholder": "Select a mobile money operator"
+          },
+          "sort_code": {
+            "label": "Sort code",
+            "placeholder": "Enter sort code"
+          },
+          "ifsc_code": {
+            "label": "IFSC code",
+            "placeholder": "Enter IFSC code"
+          },
+          "routing_number": {
+            "label": "Routing number",
+            "placeholder": "Enter routing number"
+          },
+          "bank_address": {
+            "label": "Bank address",
+            "placeholder": "Enter bank address"
+          }
+        },
+        "validation": {
+          "name": {
+            "required": "Business name is a required value"
+          },
+          "first_name": {
+            "required": "First name is a required value"
+          },
+          "last_name": {
+            "required": "Last name is a required value"
+          },
+          "email": {
+            "required": "Email address is a required value"
+          },
+          "bank_name": {
+            "required": "Bank name is a required value"
+          },
+          "payment_method": {
+            "required": "Payment method is a required value"
+          },
+          "country": {
+            "required": "Country is a required value"
+          },
+          "account_name": {
+            "required": "Account name is a required value"
+          },
+          "account_number": {
+            "required": "Account number is a required value",
+            "length": "Account number must be a minimum of 10 digits"
+          },
+          "sort_code": {
+            "required": "Sort code is a required value"
+          },
+          "swift_code": {
+            "required": "Swift code is a required value"
+          },
+          "bic_code": {
+            "required": "BIC code is a required value"
+          },
+          "routing_number": {
+            "required": "Routing number is a required value"
+          },
+          "mobile_money_code": {
+            "required": "Mobile money code is a required value"
+          },
+          "bank_address": {
+            "required": "Bank address is a required value"
+          }
+        },
+        "button": {
+          "back": "Back",
+          "add_vendor": "Add vendor",
+          "save_vendor": "Save vendor"
+        },
+        "toast": {
+          "add_vendor_success": "Vendor added successfully 🎉",
+          "edit_vendor_success": "Vendor modified successfully 🎉"
+        }
+      }
+    },
+    "edit_vendor": {
+      "title": "Edit vendor"
+    },
+    "vendor_details": {
+      "breadcrumb": {
+        "vendors": "Vendors"
+      },
+      "vendor_details": "Vendor details",
+      "vendor_since": "Vendor since",
+      "vendor_id": "Vendor ID",
+      "vendor_email": "Email address",
+      "id_copied": "Vendor ID copied 🎉",
+      "button": {
+        "create_payment": "Create payment"
+      },
+      "payments": {
+        "table": {
+          "columns": {
+            "date": "Date",
+            "payment_method": "Payment method",
+            "amount": "Amount",
+            "paid_from": "Paid from"
+          },
+          "empty": {
+            "title": "No payments",
+            "button": "Make a payment to this vendor"
+          }
+        },
+        "header": {
+          "total_payments": "Total payments",
+          "total_amount_paid": "Total amount paid"
+        }
+      },
+      "bank_details": {
+        "bank_account": "Bank account",
+        "payment_method": "Payment method",
+        "bank_name": "Bank name",
+        "account_name": "Account name",
+        "account_number": "Account number",
+        "bank_address": "Bank address",
+        "bank_branch": "Bank branch",
+        "iban": "iban",
+        "currency": "currency"
+      },
+      "mobile_money_details": {
+        "mobile_money": "Mobile money",
+        "account_name": "Account name",
+        "mobile_number": "Mobile number",
+        "local_currency": "Local currency",
+        "network": "network"
+      },
+      "actions": {
+        "account": "Account",
+        "edit_information": "Edit vendor",
+        "delete_vendor": "Delete vendor"
+      },
+      "delete_vendor_modal": {
+        "title": "Delete vendor?",
+        "description": "This will permanently remove the vendor's information. Past payments associated with the vendor will still remain. This action cannot be undone.",
+        "button": {
+          "delete_vendor": "Delete vendor",
+          "cancel": "Cancel"
+        },
+        "toast": {
+          "success": "Vendor deleted successfully 🎉"
+        }
+      },
+      "tabs": {
+        "details": "Details",
+        "payments": "Payments history"
+      }
+    }
+  }
+}

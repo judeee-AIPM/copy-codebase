@@ -1,0 +1,183 @@
+{
+  "customers": {
+    "title": "Clients",
+    "add_customer_btn": "Ajouter le client",
+    "table": {
+      "columns": {
+        "name": "Nom",
+        "email": "E-mail",
+        "mobile": "Numéro de portable",
+        "created": "Date créée",
+        "actions": "Actes"
+      },
+      "empty": {
+        "title": "Pas de client",
+        "description": "Cliquez sur le bouton ci-dessous pour ajouter votre premier client",
+        "button": "Ajouter le client"
+      },
+      "action_btns": {
+        "edit_customer": "Modifier les client",
+        "delete_customer": "Supprimer le client"
+      }
+    },
+    "add_customer": {
+      "title": "Ajouter le client",
+      "form": {
+        "fields": {
+          "customer_details": "Détails du client",
+          "billing_information": "Informations de facturation",
+          "customer_type": {
+            "title": "Type de client",
+            "options": {
+              "individual": "Individuel",
+              "business": "Entreprise"
+            }
+          },
+          "customer_name": {
+            "label": "Nom",
+            "placeholder": "John Doe"
+          },
+          "customer_email": {
+            "label": "Adresse email",
+            "placeholder": "Johndoe@example.com"
+          },
+          "customer_phone": {
+            "label": "Numéro de portable"
+          },
+          "billing_address": {
+            "title": "Adresse de facturation",
+            "country": {
+              "placeholder": "Pays de sélection"
+            },
+            "street": {
+              "placeholder": "Adresse de la rue"
+            },
+            "building_no": {
+              "placeholder": "Bâtiment no. "
+            },
+            "city": {
+              "placeholder": "Entrer dans la ville"
+            },
+            "state": {
+              "placeholder": "État"
+            },
+            "zip_code": {
+              "placeholder": "Zip (001001)"
+            }
+          },
+          "shipping_address": {
+            "title": "Adresse de livraison",
+            "same_as_billing": "Identique à l'adresse de facturation"
+          }
+        },
+        "validation": {
+          "name": {
+            "required": "Le nom est une valeur requise"
+          },
+          "email": {
+            "required": "L'adresse e-mail est une valeur requise"
+          },
+          "mobile": {
+            "required": "Le numéro de mobile est une valeur requise.",
+            "invalid": "Le numéro de mobile doit être un numéro de téléphone valide",
+            "not_supported": "Nous ne soutenons pas ce pays"
+          },
+          "billing_address": {
+            "street": {
+              "required": "L'adresse de la rue est une valeur requise"
+            },
+            "city": {
+              "required": "La ville est une valeur requise"
+            },
+            "state": {
+              "required": "L'état est une valeur requise"
+            },
+            "zip_code": {
+              "required": "Le code postal est une valeur requise",
+              "length": "Le code postal doit être exactement 5 chiffres"
+            },
+            "country": {
+              "required": "Le pays est une valeur requise"
+            }
+          }
+        },
+        "button": {
+          "back": "Dos",
+          "add_customer": "Ajouter le client",
+          "save_customer": "Enregistrer le client"
+        }
+      },
+      "toast": {
+        "add_success": "Le client a ajouté avec succès 🎉",
+        "edit_success": "Le client modifié avec succès 🎉"
+      }
+    },
+    "edit_customer": {
+      "title": "Éditer le client"
+    },
+    "customer_details": {
+      "breadcrumb": {
+        "customers": "Clients"
+      },
+      "customer_details": "Détails du client",
+      "customer_since": "Client depuis",
+      "customer_id": "ID du client",
+      "customer_type": "Type de client",
+      "customer_email": "Adresse email",
+      "customer_phone": {
+        "title": "Numéro de portable",
+        "not_provided": "Numéro de mobile non fourni"
+      },
+      "not_provided": "Non fourni",
+      "id_copied": "ID client copié 🎉",
+      "address": {
+        "title": "Adresse",
+        "billing_address": "Adresse de facturation",
+        "shipping_details": "Détails de l'expédition"
+      },
+      "button": {
+        "create_invoice": "Créer une facture"
+      },
+      "invoices": {
+        "table": {
+          "columns": {
+            "due_date": "Date d'échéance",
+            "amount": "Montant",
+            "balance_due": "Équilibre dû",
+            "status": "Statut"
+          },
+          "empty": {
+            "title": "Pas de facture",
+            "button": "Créer une facture"
+          }
+        },
+        "header": {
+          "paid": "Payé",
+          "unpaid": "Non rémunéré",
+          "overdue": "En retard",
+          "total_paid": "Total payé"
+        }
+      },
+      "actions": {
+        "account": "Compte",
+        "edit_information": "Modifier les client",
+        "delete_customer": "Supprimer le client"
+      },
+      "delete_customer_modal": {
+        "title": "Supprimer le client?",
+        "description": "Cette action supprimera définitivement les informations du client. Les anciens paiements et factures associés au client seront conservés. Cette action est irréversible.",
+        "button": {
+          "delete_customer": "Supprimer le client",
+          "cancel": "Annuler"
+        },
+        "toast": {
+          "success": "Client supprimé avec succès 🎉"
+        }
+      },
+      "tabs": {
+        "details": "Détails",
+        "invoices": "Factures"
+      }
+    }
+  }
+}

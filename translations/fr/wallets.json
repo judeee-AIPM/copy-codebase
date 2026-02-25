@@ -1,0 +1,102 @@
+{
+  "wallets": {
+    "title": "Portefeuilles",
+    "wallet_card": {
+      "fund_account": {
+        "title": "Compte de fonds",
+        "bank_transfer": "Via le transfert bancaire",
+        "mobile_money": "Via l'argent mobile"
+      },
+      "payout": "Effectuer un paiement",
+      "transaction": "Voir les transactions"
+    },
+    "bank_transfer": {
+      "title": "Compte de fonds {currency}",
+      "description": "Vos clients peuvent vous payer avec ce numéro de compte. Vous pouvez également approvisionner votre solde {currency} en effectuant un virement sur le numéro de compte.",
+      "account_name": "Nom du compte",
+      "account_number": "Numéro de compte",
+      "bank_name": "Nom de banque",
+      "accout_details": "Détails du compte",
+      "copy_btn": "Copier les détails",
+      "copied": "copié"
+    },
+
+    "mobile_money": {
+      "title": "Fonds le compte via de l'argent mobile",
+      "description": "Entrez les informations de l'expéditeur ci-dessous. Nous leur enverrons des instructions pour finaliser le paiement.",
+      "form": {
+        "amount": {
+          "label": "Entrer le montant",
+          "placeholder": "0,00"
+        },
+        "mobile_number": {
+          "label": "Numéro de mobile de l'expéditeur",
+          "placeholder": "",
+          "description": "Ceci est le numéro de compte de l'argent mobile de votre expéditeur."
+        },
+        "description": {
+          "label": "Description",
+          "placeholder": "Entrez description"
+        },
+        "button": {
+          "submit": "Confirmer et soumettre",
+          "cancel": "Annuler"
+        }
+      },
+      "validation": {
+        "amount": {
+          "required": "Le montant est une valeur requise.",
+          "min": "Le montant doit être d'au moins 1."
+        },
+        "mobile_number": {
+          "required": "Le numéro de mobile de l'expéditeur est une valeur requise.",
+          "invalid": "Le numéro de mobile de l'expéditeur doit être un numéro de téléphone valide",
+          "not_supported": "Nous ne soutenons pas ce pays"
+        },
+        "description": {
+          "required": "Description est une valeur requise.",
+          "min": "La description doit comporter au moins 2 caractères."
+        }
+      },
+      "notification": {
+        "success": {
+          "title": "Réussi",
+          "description": "Nous avons envoyé des instructions de paiement aux coordonnées fournies. Vous devriez recevoir une notification une fois la transaction terminée.",
+          "dismiss_btn": "Rejeter"
+        },
+        "error": "Échec de la transaction"
+      }
+    },
+
+    "new_wallet": {
+      "title": "Demander un nouveau portefeuille",
+      "open": "Ouvrir",
+      "sub_open": "{total}+ Devises",
+
+      "form": {
+        "account": {
+          "label": "Sélectionnez le compte virtuel",
+          "placeholder": "Sélectionner le compte"
+        },
+        "button": {
+          "submit": "Soumettre une demande",
+          "cancel": "Annuler"
+        }
+      },
+      "validation": {
+        "account": {
+          "required": "Le compte est une valeur requise.",
+          "min": "Le compte doit comporter au moins 2 caractères."
+        }
+      },
+      "notification": {
+        "success": {
+          "title": "Réussi",
+          "description": "Votre demande de compte virtuel {currency} a été reçue et est en cours de traitement.",
+          "dismiss_btn": "Rejeter"
+        },
+        "error": "Échec de la transaction"
+      }
+    }
+  }
+}

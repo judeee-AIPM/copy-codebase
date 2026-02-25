@@ -1,0 +1,101 @@
+{
+  "wallets": {
+    "title": "Wallets",
+    "button": "Add New Wallet",
+    "wallet_card": {
+      "fund_account": {
+        "title": "Fund account",
+        "bank_transfer": "Via Bank Transfer",
+        "mobile_money": "Via Mobile Money"
+      },
+      "payout": "Make payout",
+      "transaction": "View transaction",
+      "convert": "convert"
+    },
+    "bank_transfer": {
+      "title": "Fund {currency} account",
+      "description": "Your customers can pay you with this account number. You can also fund your {currency} balance by doing a transfer to the account number.",
+      "account_name": "Account name",
+      "account_number": "Account number",
+      "bank_name": "Bank name",
+      "accout_details": "Account details",
+      "copy_btn": "Copy details",
+      "copied": "copied"
+    },
+    "mobile_money": {
+      "title": "Fund account via mobile money",
+      "description": "Enter sender's information below. We'll send them instructions on completing the payment.",
+      "form": {
+        "amount": {
+          "label": "Enter amount",
+          "placeholder": "0.00"
+        },
+        "mobile_number": {
+          "label": "Sender's mobile number",
+          "placeholder": "",
+          "description": "This is your sender's mobile money account number."
+        },
+        "description": {
+          "label": "Description",
+          "placeholder": "Enter description"
+        },
+        "button": {
+          "submit": "Confirm and submit",
+          "cancel": "Cancel"
+        }
+      },
+      "validation": {
+        "amount": {
+          "required": "Amount is a required value.",
+          "min": "Amount must be at least 1."
+        },
+        "mobile_number": {
+          "required": "Sender's mobile number is a required value.",
+          "invalid": "Sender's mobile number must be a valid phone number",
+          "not_supported": "We do not support this country"
+        },
+        "description": {
+          "required": "Description is a required value.",
+          "min": "Description must be at least 2 characters long."
+        }
+      },
+      "notification": {
+        "success": {
+          "title": "Successful",
+          "description": "We have sent instructions on the payment to the details provided. You should receive a notification once the transaction has been completed.",
+          "dismiss_btn": "Dismiss"
+        },
+        "error": "Transaction failed"
+      }
+    },
+    "new_wallet": {
+      "title": "Request new wallet",
+      "open": "Open",
+      "sub_open": "{total}+ currencies",
+      "form": {
+        "account": {
+          "label": "Select virtual account",
+          "placeholder": "Select account"
+        },
+        "button": {
+          "submit": "Submit request",
+          "cancel": "Cancel"
+        }
+      },
+      "validation": {
+        "account": {
+          "required": "Account is a required value.",
+          "min": "Account must be at least 2 characters long."
+        }
+      },
+      "notification": {
+        "success": {
+          "title": "Successful",
+          "description": "Your request for a {currency} virtual account has been received and is being processed.",
+          "dismiss_btn": "Dismiss"
+        },
+        "error": "Transaction failed"
+      }
+    }
+  }
+}

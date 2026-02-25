@@ -1,0 +1,242 @@
+{
+  "invoices": {
+    "title": "Invoices",
+    "description": "Here's your stats for today! Manage all your invoices and receipts.",
+    "new_button": "New invoice",
+    "cards": {
+      "all_invoices": "All invoices",
+      "total_paid": "Total paid",
+      "overdue": "Overdue",
+      "unpaid": "Unpaid"
+    },
+    "invoices_table": {
+      "table_column": {
+        "invoice_no": "Invoice No.",
+        "recipient": "Recipient",
+        "amount": "Amount",
+        "date_issued": "Date Issued",
+        "due_date": "Due Date",
+        "status": "Status",
+        "action": "Action"
+      },
+      "table_action": {
+        "view": {
+          "title": "View invoice"
+        },
+        "mark": {
+          "title": "Mark as paid",
+          "description": "Are you sure you want to change the payment status of this invoice? This action cannot be undone.",
+          "button": {
+            "cancel": "Cancel",
+            "submit": "Mark as paid"
+          }
+        },
+        "remind": {
+          "title": "Send reminder",
+          "description": "Are you sure you want to send a reminder to this recipient? This action cannot be undone.",
+          "button": {
+            "cancel": "Cancel",
+            "submit": "Send reminder"
+          }
+        }
+      },
+      "table_meta": {
+        "updated": "updated",
+        "view": "viewing {start}-{last} of {total} results"
+      },
+      "table_status": {
+        "all": "All invoices",
+        "paid": "Paid invoices",
+        "unpaid": "Unpaid invoices",
+        "overdue": "Overdue invoices"
+      }
+    },
+    "new_invoice": {
+      "new_invoice_form": {
+        "title": "New Invoice",
+        "back": "Back",
+        "form": {
+          "customer": {
+            "label": "Customer",
+            "placeholder": "Select customer",
+            "new_button": "Create new customer"
+          },
+          "item_details": {
+            "label": "Item Details",
+            "item": {
+              "label": "Item",
+              "placeholder": "E.g warehouse"
+            },
+            "price_per_unit": {
+              "label": "Price/unit",
+              "placeholder": "0.00"
+            },
+            "quanitity": {
+              "label": "Qty",
+              "placeholder": "0"
+            },
+            "subtotal": {
+              "label": "Subtotal",
+              "placeholder": "0.00"
+            },
+            "new_btn": "Add new item"
+          },
+          "taxes": {
+            "label": "Taxes",
+            "placeholder": "Choose one or more taxes",
+            "new_button": "Create new tax"
+          },
+          "discount": {
+            "label": "Discount",
+            "type": {
+              "label": "Type",
+              "placeholder": "Select an discount type"
+            },
+            "value": {
+              "label": "Value",
+              "placeholder": "Enter the value of this discount"
+            }
+          },
+          "currency": {
+            "label": "Currency",
+            "placeholder": "Select currency"
+          },
+          "total": {
+            "label": "Total amount to pay"
+          },
+          "issue_date": {
+            "label": "Issue Date",
+            "placeholder": ""
+          },
+          "due_date": {
+            "label": "Due Date",
+            "placeholder": ""
+          },
+          "description": {
+            "label": "Description",
+            "label_sub": "optional",
+            "placeholder": "Write your thoughts here..."
+          },
+          "button": {
+            "submit": "Preview",
+            "save": "Save as draft"
+          }
+        },
+        "validation": {
+          "customer": {
+            "required": "You must select a customer to create this invoice",
+            "invalid": "Please select a valid customer"
+          },
+          "item_details": {
+            "required": "Item details is a required value",
+            "min": "Item details must be at least 1.",
+            "item": {
+              "required": "Item is a required value",
+              "min": "Please include an item and the unit price"
+            },
+            "price_per_unit": {
+              "required": "Price per unit is a required value",
+              "min": "Price per unit must be a positive number"
+            },
+            "quanitity": {
+              "required": "Quantity is a required value",
+              "min": "Quantity must be at least 1"
+            }
+          },
+          "taxes": {
+            "required": "Taxes is a required value",
+            "min": "Item details must be at least 1."
+          },
+          "discount": {
+            "min": "Discount must be at least 0."
+          },
+          "currency": {
+            "required": "Currency is a required value"
+          },
+          "issue_date": {
+            "required": "Issued date is a required value",
+            "min": "Issued date must be at least 1."
+          },
+          "due_date": {
+            "required": "Due date is a required value",
+            "min": "Due date must be at least 1."
+          },
+          "description": {
+            "required": "Description is a required value",
+            "max": "Description must be  at most 200 characters long."
+          },
+          "button": {
+            "submit": "Preview",
+            "save": "Save for later"
+          }
+        },
+        "notification": {
+          "success": "New invoice created successfully",
+          "save": "Invoice saved successfully",
+          "error": "Something went wrong"
+        }
+      }
+    },
+    "invoice_detail": {
+      "invoices_btn": "Invoices",
+      "send_btn": "Send",
+      "edit_btn": "Edit",
+      "bill_from": "Bill From",
+      "bill_to": "Bill To",
+      "issued_on": "Issued On",
+      "due_on": "Due On",
+      "items_table": {
+        "table_column": {
+          "products": "Products",
+          "qty": "Qty.",
+          "price": "Price",
+          "total": "Total"
+        }
+      },
+      "subtotal": "Subtotal",
+      "discount": "Discount",
+      "total": "Total"
+    },
+    "new_tax": {
+      "title": "Create New Tax",
+      "new_tax_form": {
+        "form": {
+          "title": {
+            "label": "Tax title",
+            "placeholder": "Enter tax title here..."
+          },
+          "rate": {
+            "label": "Tax rate",
+            "placeholder": "Enter tax rate here..."
+          },
+          "type": {
+            "label": "Tax type",
+            "placeholder": "Enter tax type here..."
+          },
+          "button": {
+            "submit": "Save tax",
+            "cancel": "Cancel"
+          }
+        },
+        "validation": {
+          "title": {
+            "required": "Tax title is a required value",
+            "min": "Tax title must be at least 2 characters long."
+          },
+          "rate": {
+            "required": "Tax rate is a required value",
+            "min": "Tax rate must be a positive number"
+          },
+          "type": {
+            "required": "Tax type is a required value",
+            "min": "Tax type must be a positive number"
+          },
+          "business": {
+            "required": "Business is a required value",
+            "invalid": "Business ID must be a valid UUID"
+          }
+        }
+      }
+    }
+  }
+}

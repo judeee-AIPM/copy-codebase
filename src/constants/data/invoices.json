@@ -1,0 +1,62 @@
+[
+  {
+    "id": "16f3f7c3-9dfe-4b42-9849-dad63294dc86",
+    "date": "Apr 16, 10:55AM",
+    "reciepentName": "Omega Computers",
+    "reciepentEmail": "omegacomputerslimited@gmail.com",
+    "dueDate": "Apr 16, 10:55AM",
+    "status": "draft",
+    "amount": 0,
+    "invoice": "231412"
+  },
+  {
+    "id": "3cbf11d2-fcfa-4431-b34a-f93558bae592",
+    "date": "Apr 16, 10:55AM",
+    "reciepentName": "Jane Doe",
+    "reciepentEmail": "JaneDoe@mail.com",
+    "amount": 0,
+    "invoice": "231412",
+    "dueDate": "Apr 16, 10:55AM",
+    "status": "paid"
+  },
+  {
+    "id": "01e7875e-2871-41d4-95b3-93b5a2bea2fe",
+    "date": "Apr 16, 10:55AM",
+    "reciepentName": "Omega Computers",
+    "reciepentEmail": "omegacomputerslimited@gmail.com",
+    "dueDate": "Apr 16, 10:55AM",
+    "status": "draft",
+    "amount": 0,
+    "invoice": "231412"
+  },
+  {
+    "id": "9a9fcd45-657f-4267-ad05-aa9d8576c508",
+    "date": "Apr 16, 10:55AM",
+    "reciepentName": "Jane Doe",
+    "reciepentEmail": "JaneDoe@mail.com",
+    "amount": 0,
+    "invoice": "231412",
+    "dueDate": "Apr 16, 10:55AM",
+    "status": "overdue"
+  },
+  {
+    "id": "2a099695-0389-4ea7-ba75-96329f3ae088",
+    "date": "Apr 16, 10:55AM",
+    "reciepentName": "Omega Computers",
+    "reciepentEmail": "omegacomputerslimited@gmail.com",
+    "dueDate": "Apr 16, 10:55AM",
+    "status": "unpaid",
+    "amount": 0,
+    "invoice": "231412"
+  },
+  {
+    "id": "7270e50f-d9ed-4a6c-8c2a-7c348996f450",
+    "date": "Apr 16, 10:55AM",
+    "reciepentName": "Jane Doe",
+    "reciepentEmail": "JaneDoe@mail.com",
+    "amount": 0,
+    "invoice": "231412",
+    "dueDate": "Apr 16, 10:55AM",
+    "status": "paid"
+  }
+]

@@ -1,0 +1,16 @@
+services:
+  app-frontend:
+    extends:
+      file: docker-compose.yml
+      service: app-frontend
+
+  cypress:
+    image: cypress/included:14.0.2
+    depends_on:
+      - app-frontend
+    volumes:
+      - .:/e2e
+      - ./results:/e2e/results
+    working_dir: /e2e
+    environment:
+      - CYPRESS_baseUrl=http://app-frontend:3000

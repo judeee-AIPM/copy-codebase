@@ -1,0 +1,52 @@
+[
+  {
+    "id": "16f3f7c3-9dfe-4b42-9849-dad63294dc86",
+    "description": "Order of 1000 biodegradable food containers",
+    "quantity": "1000 bags",
+    "categories": ["packaging", "eco-friendly", "food service"],
+    "date_sent": "2025-07-01",
+    "expiry_date": "2025-07-15",
+    "responses": 3,
+    "status": "open"
+  },
+  {
+    "id": "a2b1c4d5-6e7f-8a9b-0c1d-2e3f4a5b6c7d",
+    "description": "Bulk request for 500 LED light bulbs",
+    "quantity": "500 Kilograms",
+    "categories": ["lighting", "electronics", "energy-saving"],
+    "date_sent": "2025-06-28",
+    "expiry_date": "2025-07-10",
+    "responses": 5,
+    "status": "negotiating"
+  },
+  {
+    "id": "b7c8d9e0-f1a2-3b4c-5d6e-7f8a9b0c1d2e",
+    "description": "Supply of 200 ergonomic office chairs",
+    "quantity": "200 Kilograms",
+    "categories": ["furniture", "office", "ergonomics"],
+    "date_sent": "2025-06-20",
+    "expiry_date": "2025-07-05",
+    "responses": 2,
+    "status": "closed"
+  },
+  {
+    "id": "c3d4e5f6-a7b8-9c0d-1e2f-3a4b5c6d7e8f",
+    "description": "Request for 50 industrial air purifiers",
+    "quantity": "50 bags",
+    "categories": ["industrial", "air quality", "equipment"],
+    "date_sent": "2025-06-10",
+    "expiry_date": "2025-06-30",
+    "responses": 0,
+    "status": "expired"
+  },
+  {
+    "id": "d9e0f1a2-b3c4-5d6e-7f8a-9b0c1d2e3f4a",
+    "description": "Order for 3000 custom printed tote bags",
+    "quantity": "3000 Kilograms",
+    "categories": ["promotional", "bags", "custom"],
+    "date_sent": "2025-07-05",
+    "expiry_date": "2025-07-20",
+    "responses": 7,
+    "status": "open"
+  }
+]

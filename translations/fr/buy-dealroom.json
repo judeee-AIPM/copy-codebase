@@ -1,0 +1,226 @@
+{
+  "buy_dealroom": {
+    "title": "Acheter",
+    "description": "Envoyez une demande de devis pour acheter des produits",
+    "new_request_btn": "Faire une nouvelle demande",
+    "requests_table": {
+      "columns": {
+        "description": "Description",
+        "quantity": "Quantité",
+        "category": "Catégorie",
+        "date_sent": "Date envoyée",
+        "expiry_date": "Date d'expiration",
+        "responses": "Réponses",
+        "status": "Statut",
+        "action": "Action"
+      },
+      "empty": {
+        "title": "Aucune demande",
+        "description": "Cliquez sur le bouton ci-dessus pour faire une nouvelle demande"
+      },
+      "status": {
+        "open": "ouvrir",
+        "closed": "fermé",
+        "negotiating": "négociation",
+        "expired": "expiré"
+      },
+      "action": {
+        "view": "Voir"
+      }
+    },
+    "new_request": {
+      "title": "Demander la citation",
+      "form": {
+        "details": {
+          "label": "Détails",
+          "placeholder": "Entrez description"
+        },
+        "quantity": {
+          "label": "Quantité"
+        },
+        "measurement": {
+          "label": "Mesures",
+          "placeholder": "Sélectionnez l'option"
+        },
+        "shipping_terms": {
+          "label": "Conditions d'expédition",
+          "placeholder": "Sélectionnez l'option"
+        },
+        "payment_terms": {
+          "label": "Conditions de paiement",
+          "placeholder": "Sélectionnez l'option"
+        },
+        "expiry_date": {
+          "label": "Date d'expiration"
+        },
+        "keywords": {
+          "label": "Mots clés",
+          "placeholder": "Séparer avec la virgule"
+        }
+      },
+      "list_options": {
+        "measurements": {
+          "bags": "Sacs",
+          "boxes": "Boîtes",
+          "kilograms": "Kilogrammes",
+          "tonnes": "Tonnes",
+          "pieces": "Pièces"
+        },
+        "shipping_options": {
+          "door_delivery": "Livraison de porte",
+          "duty_paid_delivery": "Livraison payante",
+          "free_onboard": "Gratuit à bord",
+          "free_alongside_delivery": "Gratuit à côté de la livraison",
+          "cost_insurance_freight": "Coût, assurance et fret"
+        },
+        "payment_options": {
+          "part_payment": "Paiement des pièces",
+          "escrow": "Service d'entiercement"
+        }
+      },
+      "validation": {
+        "description": {
+          "required": "La description de la citation est une valeur requise",
+          "min": "La description de la citation doit comporter au moins 2 caractères"
+        },
+        "quantity": {
+          "required": "La quantité est une valeur requise",
+          "invalid": "La quantité ne doit contenir que des chiffres et ne peut pas être 0"
+        },
+        "measurement": {
+          "required": "La mesure est une valeur requise"
+        },
+        "shipping_terms": {
+          "required": "Les conditions d'expédition sont une valeur requise"
+        },
+        "payment_terms": {
+          "required": "Les conditions de paiement sont une valeur requise"
+        },
+        "expiry_date": {
+          "invalid": "La date d'expiration ne peut pas être dans le passé"
+        },
+        "keywords": {
+          "required": "Veuillez ajouter au moins un mot-clé"
+        }
+      },
+      "button": {
+        "cancel": "Annuler",
+        "send_request": "Envoyer une demande"
+      }
+    },
+    "request_details": {
+      "title": "Demander les détails",
+      "breadcrumbs": {
+        "buy": "Acheter",
+        "request_details": "Demander"
+      },
+      "tabs": {
+        "request_details": "Demander les détails",
+        "responses": "Réponses"
+      },
+      "details": {
+        "quantity": "Quantité",
+        "shipping_terms": "Conditions d'expédition",
+        "payment_terms": "Conditions de paiement",
+        "expiry_date": "Date d'expiration",
+        "keywords": "Mots clés",
+        "details": "Détails"
+      },
+      "responses_table": {
+        "title": "Réponses",
+        "columns": {
+          "seller_name": "Nom du vendeur",
+          "quoted_price": "Prix ​​cité",
+          "quantity": "Quantité",
+          "delivery_time": "Délai de livraison",
+          "quote_date": "Date de citation",
+          "action": {
+            "title": "Action",
+            "view_btn": "Voir"
+          }
+        }
+      }
+    },
+    "response_details": {
+      "title": "Détails de la réponse",
+      "breadcrumbs": {
+        "buy": "Acheter",
+        "request_details": "Demander les détails",
+        "response": "Réponse"
+      },
+      "accept_offer_modal": {
+        "title": "Accepter l'offre",
+        "description": "Vous êtes sur le point de verser un paiement à ce vendeur, veuillez confirmer toutes les conditions avant de continuer",
+        "button": {
+          "pay_later": "Payer plus tard",
+          "pay_now": "Payer maintenant"
+        }
+      },
+      "seller_details": {
+        "title": "Détails du vendeur",
+        "msg_seller_btn": "Vendeur de messages",
+        "personal_info": {
+          "name": "Nom",
+          "country": "Pays",
+          "mobile_no": "Numéro de portable",
+          "email": "E-mail",
+          "categories": "Catégories",
+          "bio": "Bio"
+        }
+      },
+      "request": {
+        "title": "Demander les détails",
+        "details": {
+          "quantity": "Quantité",
+          "shipping_terms": "Conditions d'expédition",
+          "payment_terms": "Conditions de paiement",
+          "expiry_date": "Date d'expiration",
+          "keywords": "Mots clés",
+          "details": "Détails"
+        }
+      },
+      "documents": {
+        "tabs": {
+          "documents_sent": "Documents envoyés",
+          "documents_received": "Documents reçus"
+        },
+        "table": {
+          "columns": {
+            "document_name": "Nom de document",
+            "date_sent": "Date envoyée",
+            "action": {
+              "title": "Action",
+              "view_btn": "Voir"
+            }
+          }
+        },
+        "send_document_modal": {
+          "title": "Envoyer un document",
+          "form": {
+            "name": {
+              "label": "Nom de document",
+              "placeholder": "Entrez le nom du document"
+            },
+            "document_file": {
+              "label": "Télécharger le document"
+            }
+          },
+          "validation": {
+            "name": {
+              "required": "Le nom du document est une valeur requise",
+              "min": "Le nom du document doit comporter au moins 2 caractères"
+            },
+            "document_file": {
+              "required": "Le fichier de document est requis"
+            }
+          },
+          "button": {
+            "cancel": "Annuler",
+            "submit": "Soumettre"
+          },
+          "toast": "Document envoyé avec succès!"
+        }
+      }
+    }
+  }
+}

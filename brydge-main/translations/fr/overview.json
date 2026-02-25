@@ -1,0 +1,86 @@
+{
+  "overview": {
+    "title": "Aperçu",
+    "balance": {
+      "title": "Solde total",
+      "view": "Détails du compte",
+      "switch_wallet": "Commutation de la portefeuille",
+      "updated": "Mis à jour"
+    },
+    "rate_today": {
+      "title": "Les taux d'aujourd'hui",
+      "view": "Voir",
+      "change_currency": "Changer de monnaie"
+    },
+    "recent_transactions": {
+      "title": "Transactions récentes",
+      "this_month": "Ce mois-ci",
+      "table_column": {
+        "date": "Date",
+        "to_from": "À / depuis",
+        "payment_method": "Mode de paiement",
+        "amount": "Montant"
+      },
+      "table_error": {},
+      "table_empty": {
+        "title": "Pas encore de transactions",
+        "get_started": "Commencer",
+        "unverified": "Activez les transactions sur votre compte lorsque vous terminez la documentation et la vérification de votre entreprise.",
+        "no-transaction": "Vous n'avez pas encore effectué de transactions. "
+      },
+      "view": "Afficher les paiements",
+      "updated": "Mis à jour"
+    },
+    "cash_flow": {
+      "title": "Des flux de trésorerie",
+      "this_month": "Ce mois-ci",
+      "view": "Afficher tous les paiements",
+      "updated": "Mis à jour"
+    },
+    "outstanding_invoices": {
+      "title": "Factures exceptionnelles",
+      "table_column": {
+        "period": "période",
+        "amount": "Montant"
+      },
+      "view": "Afficher toutes les factures",
+      "updated": "Mis à jour"
+    },
+    "top_customers_by_spend": {
+      "title": "Les meilleurs clients par dépenses",
+      "table_column": {
+        "customer": "Client",
+        "total_spend": "Dépenses totales"
+      },
+      "view": "Afficher tous les clients",
+      "updated": "Mis à jour"
+    },
+    "account_details": {
+      "title": "Détails du compte",
+      "description": "Ce sont les détails de votre compte virtuel sur Brydge:",
+      "copy_details": "Copier les détails",
+      "greeting": "Cher",
+      "toast": {
+        "copied_account_details": "Détails du compte copiés",
+        "copied_account_number": "Numéro de compte copié"
+      }
+    },
+    "switch_exchange_currency": {
+      "title": "Sélectionner l'échange de devises",
+      "form": {
+        "source_currency": {
+          "label": "Densité source",
+          "placeholder": "Sélectionnez la monnaie source"
+        },
+        "destination_currency": {
+          "label": "Densité de destination",
+          "placeholder": "Sélectionner la devise de destination"
+        },
+        "button": {
+          "submit": "Soumettre",
+          "cancel": "Annuler"
+        }
+      }
+    }
+  }
+}

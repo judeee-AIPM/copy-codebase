@@ -1,0 +1,52 @@
+{
+  "trade_finance": {
+    "title": "Trade finance",
+    "description": "Access funds to trade globally",
+    "card": {
+      "finance_type": "Finance type",
+      "finance_limit": "Financing limit",
+      "pros": "Pros",
+      "cons": "Cons",
+      "apply_btn": "Apply"
+    },
+    "partners": {
+      "brydge": {
+        "finance_type": "Invoice Discounting",
+        "pros": {
+          "processing_time": "Less than 48hrs processing time",
+          "funding_amount": "Access up-to ₦100,000,000 in invoice financing",
+          "tenure": "30 days tenure"
+        },
+        "cons": {
+          "business_type": "Only available to Nigerian Businesses",
+          "transaction_type": "Finances only Nigerian Transactions",
+          "rates": "Rates- 5%/invoice/month"
+        }
+      },
+      "fluna": {
+        "finance_type": "Export & Import Finance",
+        "pros": {
+          "business_type": "Ideal for exporters and importers",
+          "funding_amount": "Financing available from $10,000 to $200,000",
+          "tenure": "120 days loan tenure"
+        },
+        "cons": {
+          "business_type": "Not suitable for exporters and importers lacking at least 20% equity contribution in the business/company."
+        }
+      },
+      "breeze": {
+        "finance_type": "Letter of Credit Finance",
+        "pros": {
+          "access_provision": "Provides access to LCs from US Banks.",
+          "business_type": "Ideal for Supply chain businesses and Exporters",
+          "tenure": "90 days loan tenure",
+          "funding_amount": "Access $5,000,000 in financing"
+        },
+        "cons": {
+          "service_charge": "Service charge for letter of credit processing",
+          "equity_contribution": "Requires equity contribution from exporters"
+        }
+      }
+    }
+  }
+}

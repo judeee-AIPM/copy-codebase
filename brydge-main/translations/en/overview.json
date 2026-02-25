@@ -1,0 +1,86 @@
+{
+  "overview": {
+    "title": "Overview",
+    "balance": {
+      "title": "Total balance",
+      "view": "Account details",
+      "switch_wallet": "Switch wallet",
+      "updated": "Updated"
+    },
+    "rate_today": {
+      "title": "Today's rates",
+      "view": "View",
+      "change_currency": "Change currency"
+    },
+    "recent_transactions": {
+      "title": "Recent Transactions",
+      "this_month": "This month",
+      "table_column": {
+        "date": "Date",
+        "to_from": "To/From",
+        "payment_method": "Payment Purpose",
+        "amount": "Amount"
+      },
+      "table_error": {},
+      "table_empty": {
+        "title": "No transactions yet",
+        "get_started": "Get started",
+        "unverified": "Activate transactions on your account when you complete your business documentation and verification.",
+        "no-transaction": "You havent made any transactions yet. When you fund your account or make pay outs, they'd show here."
+      },
+      "view": "View payments",
+      "updated": "Updated"
+    },
+    "cash_flow": {
+      "title": "Cashflow",
+      "this_month": "This month",
+      "view": "View all payments",
+      "updated": "Updated"
+    },
+    "outstanding_invoices": {
+      "title": "Outstanding invoices",
+      "table_column": {
+        "period": "period",
+        "amount": "Amount"
+      },
+      "view": "View all invoices",
+      "updated": "Updated"
+    },
+    "top_customers_by_spend": {
+      "title": "Top customers by spend",
+      "table_column": {
+        "customer": "Customer",
+        "total_spend": "Total spend"
+      },
+      "view": "View all customers",
+      "updated": "Updated"
+    },
+    "account_details": {
+      "title": "Account details",
+      "description": "This is the details of your virtual account on Brydge:",
+      "copy_details": "Copy details",
+      "greeting": "Dear",
+      "toast": {
+        "copied_account_details": "Account details copied",
+        "copied_account_number": "Account number copied"
+      }
+    },
+    "switch_exchange_currency": {
+      "title": "Select currency exchange",
+      "form": {
+        "source_currency": {
+          "label": "Source currency",
+          "placeholder": "Select source currency"
+        },
+        "destination_currency": {
+          "label": "Destination currency",
+          "placeholder": "Select destination currency"
+        },
+        "button": {
+          "submit": "Submit",
+          "cancel": "Cancel"
+        }
+      }
+    }
+  }
+}

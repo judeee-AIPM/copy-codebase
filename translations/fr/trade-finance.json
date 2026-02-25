@@ -1,0 +1,52 @@
+{
+  "trade_finance": {
+    "title": "Financement commercial",
+    "description": "Accéder aux fonds pour faire du commerce",
+    "card": {
+      "finance_type": "Type de financement",
+      "finance_limit": "Limite de financement",
+      "pros": "Avantages",
+      "cons": "Inconvénients",
+      "apply_btn": "Appliquer"
+    },
+    "partners": {
+      "brydge": {
+        "finance_type": "Remise à la facture",
+        "pros": {
+          "processing_time": "Moins de 48 heures de traitement",
+          "funding_amount": "Accéder à 100 000 000 ₦ dans le financement des factures",
+          "tenure": "30 jours"
+        },
+        "cons": {
+          "business_type": "Seulement disponible pour les entreprises nigérianes",
+          "transaction_type": "Finances uniquement les transactions nigérianes",
+          "rates": "Taux - 5% / facture / mois"
+        }
+      },
+      "fluna": {
+        "finance_type": "Exportation et financement d'importation",
+        "pros": {
+          "business_type": "Idéal pour les exportateurs et les importateurs",
+          "funding_amount": "Financement disponible de 10 000 $ à 200 000 $",
+          "tenure": "Durée du prêt de 120 jours"
+        },
+        "cons": {
+          "business_type": "Pas adapté aux exportateurs et aux importateurs dépourvus d'au moins 20% de contribution en actions dans l'entreprise / l'entreprise."
+        }
+      },
+      "breeze": {
+        "finance_type": "Lettre de financement du crédit",
+        "pros": {
+          "access_provision": "Donne accès aux LCS à partir de banques américaines.",
+          "business_type": "Idéal pour les entreprises et les exportateurs de la chaîne d'approvisionnement",
+          "tenure": "90 jours de prêt",
+          "funding_amount": "Accéder à 5 000 000 $ de financement"
+        },
+        "cons": {
+          "service_charge": "Frais de service pour le traitement de la lettre de crédit",
+          "equity_contribution": "Nécessite une contribution des actions des exportateurs"
+        }
+      }
+    }
+  }
+}

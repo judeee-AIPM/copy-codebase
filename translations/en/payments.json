@@ -1,0 +1,487 @@
+{
+  "payments": {
+    "title": "Payments",
+    "button": "New payment",
+    "verification_prompt": {
+      "title": "You haven’t verified your business.",
+      "description": "To make and accept payments, verify your business.",
+      "button": "Verify business"
+    },
+    "tabs": {
+      "sent": "Sent",
+      "received": "Received",
+      "all": "All"
+    },
+    "tables": {
+      "title": "No payments yet",
+      "unverified": {
+        "description": "Activate transactions on your account when you complete your business documentation and verification.",
+        "button": "Get started"
+      },
+      "columns": {
+        "date": "Date",
+        "to": "To",
+        "from": "From",
+        "payment_method": "Payment Purpose",
+        "account": "Account",
+        "amount": "Amount",
+        "to_from": "To/From"
+      },
+      "empty": {
+        "title": "No payments yet",
+        "sent": "Click the button below to make your first payment.",
+        "received": "Click the button below to request your first payment.",
+        "all": "Create or request a payment to display your transaction history",
+        "button": {
+          "received": "Request a payment"
+        }
+      }
+    },
+    "filter": {
+      "title": "Filter",
+      "button": {
+        "reset": "Reset",
+        "apply": "Apply"
+      },
+      "filters": {
+        "no_filter": "No filters applied",
+        "add_filter": "Add filter",
+        "category": {
+          "title": "Category",
+          "sub_items": {
+            "sent": "Sent",
+            "received": "Received",
+            "all": "All payments"
+          }
+        },
+        "date": {
+          "title": "Date",
+          "button": {
+            "reset": "Reset",
+            "apply": "Apply"
+          },
+          "sub_items": {
+            "all_time": "All time",
+            "today": "Today",
+            "custom": "Custom",
+            "week": {
+              "desktop": "Last 7 days",
+              "mobile": "This week"
+            },
+            "month": {
+              "desktop": "Last 30 days",
+              "mobile": "This month"
+            },
+            "quarter": {
+              "desktop": "Last 3 months",
+              "mobile": "This quarter"
+            },
+            "six_months": {
+              "desktop": "Last 6 months",
+              "mobile": "This year"
+            }
+          }
+        },
+        "payment_method": {
+          "title": "Payment method",
+          "sub_items": {
+            "bank_transfer": "Bank transfer"
+          }
+        },
+        "account": {
+          "title": "Account",
+          "sub_items": {
+            "ngn_wallet": "Brydge NGN wallet"
+          }
+        },
+        "status": {
+          "title": "Status",
+          "sub_items": {
+            "successful": "Successful",
+            "pending": "Pending",
+            "failed": "Failed"
+          }
+        }
+      }
+    },
+    "export": {
+      "title": "Export",
+      "formats": {
+        "pdf": "Export as PDF",
+        "csv": "Export as CSV"
+      },
+      "form": {
+        "button": {
+          "cancel": "Cancel",
+          "export": "Export"
+        },
+        "title": "Export transactions",
+        "date": {
+          "title": "Date",
+          "from": {
+            "placeholder": "From"
+          },
+          "to": {
+            "placeholder": "To"
+          }
+        },
+        "pdf": {
+          "placeholder": "Download in pdf format"
+        },
+        "csv": {
+          "placeholder": "Download in csv format"
+        }
+      },
+      "validation": {
+        "date": {
+          "from": {
+            "required": "Start date is required"
+          },
+          "to": {
+            "required": "End date is required",
+            "after": "End date must be after the start date"
+          }
+        },
+        "download": {
+          "required": "Please select at least one download format (PDF or CSV)"
+        }
+      }
+    },
+    "details": {
+      "title": "Payment details",
+      "fields": {
+        "today": "Today",
+        "reference": "Reference",
+        "receipt": "Receipt",
+        "download_receipt": "Download receipt",
+        "vendor": "Vendor",
+        "vendor_gets": "Vendor gets",
+        "account_number": "Account number",
+        "transaction_fee": "Transaction fee (1.5%)",
+        "total_deducted": "Total deducted",
+        "description": "Description",
+        "date": "Date",
+        "from": "From",
+        "to": "To",
+        "status": "Status",
+        "report_issue": "Report an issue",
+        "charges": "Charges",
+        "reason": "Reason",
+        "bank_transfer": "Bank transfer",
+        "requested_docs": "Requested documents",
+        "upload_requested_docs": "Upload additional documents",
+        "more_actions": "More actions",
+        "send_money": "Send money",
+        "add_customer": "Add customer"
+      }
+    },
+    "send-money": {
+      "title": "New payment",
+      "steps": {
+        "vendor": {
+          "title": "Who are you paying?",
+          "form": {
+            "payment_type": {
+              "label": "Payment type",
+              "placeholder": "Select a payment type",
+              "description": "1 business day"
+            },
+            "name": {
+              "label": "Name",
+              "placeholder": "Vendor name",
+              "header": "Add vendor"
+            },
+            "new_vendor": {
+              "form": {
+                "name": {
+                  "label": "Name",
+                  "placeholder": "Enter the vendor's name"
+                },
+                "email": {
+                  "label": "Email address (optional)",
+                  "placeholder": "johndoe@example.com"
+                },
+                "phone": {
+                  "label": "Mobile number (optional)",
+                  "placeholder": "Enter mobile number"
+                },
+                "address": {
+                  "country": {
+                    "label": "Country",
+                    "placeholder": "Select vendor's country"
+                  },
+                  "state": {
+                    "label": "State",
+                    "placeholder": "Enter vendor's state"
+                  },
+                  "city": {
+                    "label": "City",
+                    "placeholder": "Enter vendor's city"
+                  },
+                  "zip_code": {
+                    "label": "Postal / Zip code",
+                    "placeholder": "Enter zip code"
+                  },
+                  "street": {
+                    "label": "Street address",
+                    "placeholder": "Enter vendor's street address"
+                  },
+                  "house_no": {
+                    "label": "Building no. (optional)",
+                    "placeholder": "Enter vendor's house number"
+                  }
+                }
+              },
+              "address": "Address"
+            }
+          },
+          "validation": {
+            "payment_type": "Payment type is required",
+            "first_name": {
+              "required": "First name is a required value",
+              "min": "First name must be at least 2 characters long."
+            },
+            "last_name": {
+              "required": "Last name is a required value",
+              "min": "Last name must be at least 2 characters long."
+            },
+            "business_name": {
+              "required": "Business name is a required value",
+              "min": "Business name must be at least 2 characters long."
+            }
+          },
+          "vendor_types": {
+            "individual": "Individual",
+            "business": "business"
+          },
+          "button": {
+            "next": "Next",
+            "back": "Back"
+          }
+        },
+        "payment_method": {
+          "title": "Payment method",
+          "vendor": "Vendor",
+          "edit": "Edit",
+          "account": "Account",
+          "routing": "Routing",
+          "vendor_details": "Vendor details",
+          "vendor_bank_details": "Vendor bank details",
+          "form": {
+            "currency": {
+              "label": "Currency",
+              "placeholder": "Select vendor's currency"
+            },
+            "payment_method": {
+              "label": "Payment method",
+              "placeholder": "Select payment method"
+            },
+            "account_number": {
+              "label": "Account number",
+              "placeholder": "Enter account number"
+            },
+            "momo_receiver": {
+              "label": "Receiver's mobile number"
+            },
+            "bank_name": {
+              "label": "Bank name",
+              "placeholder": "Enter bank name",
+              "select": "Select bank name"
+            },
+            "swift_code": {
+              "label": "Swift code",
+              "placeholder": "Enter swift code"
+            },
+            "bic_code": {
+              "label": "BIC code",
+              "placeholder": "Enter BIC code"
+            },
+            "mobile_money_code": {
+              "label": "Mobile money operator",
+              "placeholder": "Select a mobile money operator"
+            },
+            "sort_code": {
+              "label": "Sort code",
+              "placeholder": "Enter sort code"
+            },
+            "ifsc_code": {
+              "label": "IFSC code",
+              "placeholder": "Enter IFSC code"
+            },
+            "routing_number": {
+              "label": "Routing number",
+              "placeholder": "Enter routing number"
+            },
+            "bank_address": {
+              "label": "Bank address",
+              "placeholder": "Enter bank address"
+            }
+          },
+          "validation": {
+            "currency": "Currency is required"
+          },
+          "button": {
+            "next": "Next",
+            "back": "Back"
+          }
+        },
+        "amount": {
+          "title": "Amount",
+          "rate": "Rate",
+          "transaction_fee": "Transaction fee (1%)",
+          "your_total": "Your total",
+          "send_from": "Send from",
+          "form": {
+            "source_amount": {
+              "label": "Vendor gets",
+              "placeholder": "Amount you want to send"
+            },
+            "destination_amount": {
+              "label": "You send"
+            }
+          },
+          "validation": {
+            "source_amount": "Amount is a required value"
+          },
+          "button": {
+            "next": "Next",
+            "back": "Back"
+          }
+        },
+        "additional_info": {
+          "title": "Additional information",
+          "supporting_docs": {
+            "cross_border": {
+              "requirement": "Supporting documents are required for",
+              "payment_type": "cross-border payments i.e an invoice or a purchase order"
+            },
+            "local": {
+              "amount": "For payments equal to or more than",
+              "doc_type": ", we need you to provide a supporting document for this payment. i.e an invoice or a purchase order."
+            }
+          },
+          "form": {
+            "description": {
+              "label": "Description",
+              "placeholder": "Enter description"
+            }
+          },
+          "validation": {
+            "description": "Description is a required value"
+          },
+          "button": {
+            "review": "Review and pay",
+            "back": "Back"
+          }
+        },
+        "review": {
+          "title": "Review payment details",
+          "will_get": "Will get",
+          "edit": "Edit",
+          "settlement_difference": "Final settlement might differ",
+          "fields": {
+            "name": "Name",
+            "bank": "Bank",
+            "account_number": "Account number",
+            "account_name": "Account name",
+            "from": "From",
+            "account_debited": "Account debited",
+            "initiated_on": "Initiated on",
+            "description": "Description",
+            "not_provided": "Not provided",
+            "vendor": "Vendor",
+            "vendor_details": "Vendor details",
+            "vendor_address": "Vendor's address",
+            "you_are_sending": "You are sending",
+            "total_deducted": "Total deducted",
+            "payment_summary": "Payment summary",
+            "payment_type": "Payment type",
+            "payment_method": "Payment Method",
+            "transfer": "Transfer",
+            "mobile_money": "Mobile money",
+            "bank_transfer": "Bank transfer",
+            "sending_from": "Sending from",
+            "indicative_rate": "Indicative rate*",
+            "transaction_fee": "Transaction fee",
+            "mobile_money_code": "Mobile money code",
+            "attachments": "Attachments",
+            "other": "Other"
+          },
+          "button": {
+            "send_payment": "Send payment",
+            "back": "Back"
+          },
+          "terms": {
+            "click": "By clicking Send payment, You agree to our",
+            "terms": "Terms of service",
+            "and": "and",
+            "privacy": "Privacy policy"
+          }
+        },
+        "success": {
+          "title": "Your payment is on its way!",
+          "description": {
+            "arrival": "The money should arrive within",
+            "cross_border": "2 days (48 hours)",
+            "nigerian": "30 minutes",
+            "local": "1 day (24 hours)"
+          },
+          "toast": {
+            "reference_copy_success": "Reference copied successfully!",
+            "receipt_download_success": "Receipt downloaded!"
+          },
+          "reference": "Transaction reference",
+          "will_get": "will get",
+          "receipt": "Receipt",
+          "download": "Download",
+          "button": {
+            "another_payment": "Make another payment",
+            "dashboard": "Go to dashboard"
+          }
+        }
+      },
+      "step_indicator": {
+        "desktop": {
+          "vendor": "Vendor",
+          "payment_method": "Payment method",
+          "amount": "Amount",
+          "additional_info": "Additional info",
+          "review": "Review"
+        },
+        "mobile": {
+          "vendor": "Who are you paying?",
+          "payment_method": "Payment method",
+          "amount": "Amount",
+          "additional_info": "Additional information",
+          "review": "Review payment details"
+        }
+      },
+      "transaction_pin": {
+        "title": {
+          "confirm": "Confirm payment",
+          "processing": "Processing...",
+          "reset": "Reset Transaction PIN",
+          "set_pin": "Set Transaction PIN"
+        },
+        "processing_transaction": "Processing transaction...",
+        "reset_pin": "Enter the 6-digit PIN we sent to",
+        "set_pin": "Create a 6-digit PIN for your business to process transactions",
+        "new_pin": "Enter your new 6-digit PIN",
+        "success": "Payment successful",
+        "button": {
+          "send_payment": "Send payment",
+          "back": "Back",
+          "confirm": "Confirm",
+          "cancel": "Cancel",
+          "save": "Save",
+          "submit": "Submit"
+        },
+        "confirm": {
+          "description": "Enter your 6-digit transaction PIN.",
+          "forgot": "Forgot PIN?",
+          "reset": "Reset it here"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,185 @@
+[
+  {
+    "id": "3cbf11d2-fcfa-4431-b34a-f93558bae239",
+    "name": "John Doe",
+    "email": "johndoe@gmail.com",
+    "country": "Kenya",
+    "countryCode": "+25",
+    "reference": "ve3901KLWE563",
+    "createdAt": "2025-03-08T11:41:28.506Z",
+    "type": "individual",
+    "currency": "KES",
+    "accountHolderName": "John Doe",
+    "accountNumber": "1234567890",
+    "bankName": "First Kenya Bank",
+    "paymentMethod": "Mobile money",
+    "paymentType": "cross-border",
+    "address": {
+      "country": "Kenya",
+      "state": "Kigali",
+      "city": "Yoba",
+      "street": "Broadway",
+      "houseNumber": "57",
+      "zipCode": "00291"
+    },
+    "transactions": [
+      {
+        "id": "9fd5369d-6831-4cef-a422-47da361dd1fd",
+        "paymentMethod": "Mobile money",
+        "createdAt": "2025-03-08T11:41:28.506Z",
+        "amount": "84398853",
+        "paidFrom": "Brydge NGN wallet"
+      },
+      {
+        "id": "9fd5369d-6831-4cef-a422-47da361dd1fr",
+        "paymentMethod": "Mobile money",
+        "createdAt": "2025-03-08T11:41:28.506Z",
+        "amount": "84398853",
+        "paidFrom": "Brydge NGN wallet"
+      },
+      {
+        "id": "9fd5369d-6831-4cef-a422-47da361dd1fq",
+        "paymentMethod": "Mobile money",
+        "createdAt": "2025-03-08T11:41:28.506Z",
+        "amount": "84398853",
+        "paidFrom": "Brydge NGN wallet"
+      }
+    ]
+  },
+  {
+    "id": "3cbf11d2-fcfa-4431-nksn-f93558bae239",
+    "name": "Adekunle Onosayan",
+    "email": "onosayan@gmail.com",
+    "country": "United States of America",
+    "countryCode": "+1",
+    "reference": "ve3901KLWE5347",
+    "createdAt": "2025-03-08T11:41:28.506Z",
+    "type": "individual",
+    "currency": "USD",
+    "accountHolderName": "John Doe",
+    "accountNumber": "1234567890",
+    "bankName": "First United States Bank",
+    "paymentMethod": "Bank Transfer",
+    "swiftCode": "012492",
+    "routingNumber": "012492",
+    "sortCode": "JNIIB9089",
+    "paymentType": "cross-border",
+    "address": {
+      "country": "United States of America",
+      "state": "Delaware",
+      "city": "Middletown",
+      "street": "Broadway",
+      "houseNumber": "12",
+      "zipCode": "19709"
+    },
+    "transactions": [
+      {
+        "id": "9fd5369d-6831-4cef-a422-47da361dd1fd",
+        "paymentMethod": "Bank Transfer",
+        "createdAt": "2025-03-08T11:41:28.506Z",
+        "amount": "895373",
+        "paidFrom": "Brydge NGN wallet"
+      },
+      {
+        "id": "9fd5369d-6831-4cef-a422-47da361dd1fr",
+        "paymentMethod": "Bank Transfer",
+        "createdAt": "2025-03-08T11:41:28.506Z",
+        "amount": "290993",
+        "paidFrom": "Brydge NGN wallet"
+      },
+      {
+        "id": "9fd5369d-6831-4cef-a422-47da361dd1fq",
+        "paymentMethod": "Bank Transfer",
+        "createdAt": "2025-03-08T11:41:28.506Z",
+        "amount": "219088",
+        "paidFrom": "Brydge NGN wallet"
+      }
+    ]
+  },
+  {
+    "id": "3cbf11d2-fcfa-4431-gve2-f93558bae239",
+    "name": "Groot Smart",
+    "email": "grootsmart@gmail.com",
+    "country": "Nigeria",
+    "countryCode": "+234",
+    "reference": "ve3901KJIIYUR3",
+    "createdAt": "2025-03-08T11:41:28.506Z",
+    "type": "individual",
+    "currency": "NGN",
+    "accountHolderName": "Groot Smart",
+    "accountNumber": "1234567890",
+    "bankName": "First Bank of Nigeria",
+    "paymentMethod": "Bank Transfer",
+    "paymentType": "local",
+    "transactions": [
+      {
+        "id": "9fd5369d-6831-4cef-a422-47da361dd1fd",
+        "paymentMethod": "Bank Transfer",
+        "createdAt": "2025-03-08T11:41:28.506Z",
+        "amount": "2748739",
+        "paidFrom": "Brydge NGN wallet"
+      },
+      {
+        "id": "9fd5369d-6831-4cef-a422-47da361dd1fr",
+        "paymentMethod": "Bank Transfer",
+        "createdAt": "2025-03-08T11:41:28.506Z",
+        "amount": "1984983",
+        "paidFrom": "Brydge NGN wallet"
+      },
+      {
+        "id": "9fd5369d-6831-4cef-a422-47da361dd1fq",
+        "paymentMethod": "Bank Transfer",
+        "createdAt": "2025-03-08T11:41:28.506Z",
+        "amount": "5893842",
+        "paidFrom": "Brydge NGN wallet"
+      }
+    ]
+  },
+  {
+    "id": "3cbf11d2-fcfa-4431-u943-f93558bae239",
+    "name": "John Okafor",
+    "email": "johnokafor@gmail.com",
+    "country": "Uganda",
+    "countryCode": "+27",
+    "reference": "ve3901KLWE563",
+    "createdAt": "2025-03-08T11:41:28.506Z",
+    "type": "individual",
+    "currency": "UGX",
+    "accountHolderName": "John Doe",
+    "accountNumber": "1234567890",
+    "bankName": "First Uganda Bank",
+    "paymentMethod": "Mobile money",
+    "paymentType": "cross-border",
+    "address": {
+      "country": "Uganda",
+      "state": "Somali",
+      "city": "Yoba",
+      "street": "Broadway",
+      "houseNumber": "57",
+      "zipCode": "00291"
+    },
+    "transactions": [
+      {
+        "id": "9fd5369d-6831-4cef-a422-47da361dd1fd",
+        "paymentMethod": "Mobile money",
+        "createdAt": "2025-03-08T11:41:28.506Z",
+        "amount": "849835",
+        "paidFrom": "Brydge NGN wallet"
+      },
+      {
+        "id": "9fd5369d-6831-4cef-a422-47da361dd1fr",
+        "paymentMethod": "Mobile money",
+        "createdAt": "2025-03-08T11:41:28.506Z",
+        "amount": "14388948",
+        "paidFrom": "Brydge NGN wallet"
+      },
+      {
+        "id": "9fd5369d-6831-4cef-a422-47da361dd1fq",
+        "paymentMethod": "Mobile money",
+        "createdAt": "2025-03-08T11:41:28.506Z",
+        "amount": "69820985",
+        "paidFrom": "Brydge NGN wallet"
+      }
+    ]
+  }
+]

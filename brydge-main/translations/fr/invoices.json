@@ -1,0 +1,228 @@
+{
+  "invoices": {
+    "title": "Factures",
+    "description": "Voici vos statistiques du jour ! Gérez toutes vos factures et reçus.",
+    "new_button": "Nouvelle facture",
+
+    "cards": {
+      "all_invoices": "Toutes les factures",
+      "total_paid": "Total payé",
+      "overdue": "En retard",
+      "unpaid": "Non rémunéré"
+    },
+
+    "invoices_table": {
+      "table_column": {
+        "invoice_no": "N ° de facture",
+        "recipient": "Destinataire",
+        "amount": "Montant",
+        "date_issued": "Date émise",
+        "due_date": "Date d'échéance",
+        "status": "Statut",
+        "action": "Action"
+      },
+      "table_action": {
+        "view": {
+          "title": "Afficher la facture"
+        },
+        "mark": {
+          "title": "Marquez comme payé",
+          "description": "Êtes-vous sûr de vouloir modifier l'état de paiement de cette facture? ",
+          "button": {
+            "cancel": "Annuler",
+            "submit": "Marquez comme payé"
+          }
+        },
+        "remind": {
+          "title": "Envoyer un rappel",
+          "description": "Êtes-vous sûr de vouloir envoyer un rappel à ce destinataire? ",
+          "button": {
+            "cancel": "Annuler",
+            "submit": "Envoyer un rappel"
+          }
+        }
+      },
+      "table_meta": {
+        "updated": "mis à jour",
+        "view": "Affichage des résultats {start}-{last} sur {total}"
+      },
+      "table_status": {
+        "all": "Toutes les factures",
+        "paid": "Factures payantes",
+        "unpaid": "Factures non rémunérées",
+        "overdue": "Factures en retard"
+      }
+    },
+
+    "new_invoice": {
+      "new_invoice_form": {
+        "title": "Nouvelle facture",
+        "back": "Dos",
+        "form": {
+          "customer": {
+            "label": "Client",
+            "placeholder": "Sélectionnez le client",
+            "new_button": "Créer un nouveau client"
+          },
+          "item_details": {
+            "label": "Détails de l'article",
+            "item": {
+              "label": "Article",
+              "placeholder": "Par exemple l'entrepôt"
+            },
+            "price_per_unit": {
+              "label": "Prix ​​/ unité",
+              "placeholder": "0,00"
+            },
+            "quanitity": {
+              "label": "Qté",
+              "placeholder": "0"
+            },
+            "subtotal": {
+              "label": "Total",
+              "placeholder": "0,00"
+            },
+            "new_btn": "Ajouter un nouvel article"
+          },
+          "taxes": {
+            "label": "Taxes",
+            "placeholder": "Choisissez une ou plusieurs taxes",
+            "new_button": "Créer une nouvelle taxe"
+          },
+          "discount": {
+            "label": "Rabais",
+            "type": {
+              "label": "Taper",
+              "placeholder": "Sélectionnez un type de réduction"
+            },
+            "value": {
+              "label": "Valeur",
+              "placeholder": "Entrez la valeur de cette remise"
+            }
+          },
+          "total": {
+            "label": "Montant total à payer"
+          },
+          "issue_date": {
+            "label": "Date délivrée",
+            "placeholder": ""
+          },
+          "due_date": {
+            "label": "Date d'échéance",
+            "placeholder": ""
+          },
+          "description": {
+            "label": "Description",
+            "label_sub": "facultatif",
+            "placeholder": "Écrivez vos pensées ici ..."
+          },
+          "button": {
+            "submit": "Prévisualisation",
+            "save": "Économisez plus tard"
+          }
+        },
+        "validation": {
+          "customer": {
+            "required": "Vous devez sélectionner un client pour créer cette facture",
+            "invalid": "Veuillez sélectionner un client valide"
+          },
+          "item_details": {
+            "required": "Les détails de l'article sont une valeur requise",
+            "min": "Les détails de l'article doivent être d'au moins 1.",
+            "item": {
+              "required": "L'élément est une valeur requise",
+              "min": "L'article doit comporter au moins 2 caractères."
+            },
+            "price_per_unit": {
+              "required": "Le prix par unité est une valeur requise",
+              "min": "Le prix par unité doit être un nombre positif"
+            },
+            "quanitity": {
+              "required": "La quantité est une valeur requise",
+              "min": "La quantité doit être au moins 1"
+            }
+          },
+          "taxes": {
+            "required": "Les taxes sont une valeur requise",
+            "min": "Les détails de l'article doivent être d'au moins 1."
+          },
+          "discount": {
+            "required": "La remise est une valeur requise"
+          },
+          "issue_date": {
+            "required": "La date émise est une valeur requise",
+            "min": "La date émise doit être d'au moins 1."
+          },
+          "due_date": {
+            "required": "La date d'échéance est une valeur requise",
+            "min": "La date d'échéance doit être d'au moins 1."
+          },
+          "description": {
+            "required": "La description est une valeur requise",
+            "max": "La description doit comporter au plus 200 caractères."
+          },
+          "button": {
+            "submit": "Prévisualisation",
+            "save": "Économisez plus tard"
+          }
+        },
+        "notification": {
+          "success": "Une nouvelle facture créée avec succès",
+          "save": "Facture économisée avec succès",
+          "error": "Quelque chose s'est mal passé"
+        }
+      }
+    },
+
+    "invoice_detail": {
+      "invoices_btn": "Factures",
+      "send_btn": "Envoyer",
+      "edit_btn": "Modifier",
+      "bill_from": "Facturer",
+      "bill_to": "Facturer à",
+      "issued_on": "Délivré sur",
+      "due_on": "Dû sur",
+      "items_table": {
+        "table_column": {
+          "products": "Produits",
+          "qty": "Qté.",
+          "price": "Prix",
+          "total": "Total"
+        }
+      },
+      "subtotal": "Total",
+      "discount": "Rabais",
+      "total": "Total"
+    },
+
+    "new_tax": {
+      "title": "Créer une nouvelle taxe",
+      "new_tax_form": {
+        "form": {
+          "title": {
+            "label": "Titre de taxe",
+            "placeholder": "Entrez le titre de taxe ici ..."
+          },
+          "percentage": {
+            "label": "Pourcentage d'impôt",
+            "placeholder": "Entrez le pourcentage d'impôt ici ..."
+          },
+          "button": {
+            "submit": "Épargner de l'impôt",
+            "cancel": "Annuler"
+          }
+        },
+        "validation": {
+          "title": {
+            "required": "Le titre de l'impôt est une valeur requise",
+            "min": "Le titre de l'impôt doit comporter au moins 2 caractères."
+          },
+          "percentage": {
+            "required": "Le pourcentage d'imposition est une valeur requise",
+            "min": "Le pourcentage d'imposition doit être un nombre positif"
+          }
+        }
+      }
+    }
+  }
+}

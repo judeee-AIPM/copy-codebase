@@ -1,0 +1,16 @@
+make lint
+
+# if ! git diff --exit-code; then
+#   # Stage all modified files
+#   git add .
+
+#   # Update the commit with the same commit message (this retains the original commit message)
+#   git commit --amend --no-edit
+
+#   # Optionally, you could also print a message to inform the user
+#   echo "Linting fixes were applied and the commit was updated. Proceeding with push."
+
+#   # Continue with the push
+# fi
+
+# exit 1

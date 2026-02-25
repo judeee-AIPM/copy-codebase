@@ -1,0 +1,785 @@
+{
+  "settings": {
+    "business": {
+      "title": "Business settings",
+      "tabs": {
+        "details": "Details",
+        "directors": "Directors"
+      },
+      "details": {
+        "title": "Business details",
+        "business_name": "Business name",
+        "business_type": "Business type",
+        "industry": "industry",
+        "business_address": "Business address",
+        "button": {
+          "update_address": "Update address",
+          "update_business_details": "Update business details"
+        },
+        "update_business_details": {
+          "title": "Update business details",
+          "form": {
+            "business_name": {
+              "label": "Business name",
+              "placeholder": ""
+            },
+            "industry": {
+              "label": "Industry",
+              "placeholder": ""
+            },
+            "business_type": {
+              "label": "Business type",
+              "placeholder": ""
+            },
+            "button": {
+              "submit": "Save changes",
+              "cancel": "Cancel"
+            }
+          },
+          "validation": {
+            "business_name": {
+              "required": "Business name is a required value",
+              "min": "Business name must be at least 2 characters long."
+            },
+            "industry": {
+              "required": "Industry is a required value",
+              "min": "Industry must be at least 2 characters long."
+            },
+            "business_type": {
+              "required": "Business type is a required value",
+              "min": "Business type must be at least 2 characters long."
+            }
+          },
+          "notification": {
+            "success": "Changes submitted for verification!",
+            "error": "Something went wrong"
+          }
+        },
+        "update_business_address": {
+          "title": "Update business address",
+          "form": {
+            "country": {
+              "label": "Country",
+              "placeholder": "Select country"
+            },
+            "street": {
+              "label": "Street",
+              "placeholder": ""
+            },
+            "house": {
+              "label": "House no.",
+              "placeholder": ""
+            },
+            "city": {
+              "label": "City",
+              "placeholder": ""
+            },
+            "state": {
+              "label": "State",
+              "placeholder": ""
+            },
+            "zip": {
+              "label": "Zip code",
+              "placeholder": ""
+            },
+            "utility": {
+              "label": "Utility bill",
+              "upload": "Click to upload",
+              "drag": "drag and drop",
+              "type": "PNG, JPG or PDF (max. 5mb)",
+              "placeholder": ""
+            },
+            "button": {
+              "submit": "Save changes",
+              "cancel": "Cancel"
+            }
+          },
+          "validation": {
+            "country": {
+              "required": "Country is a required value",
+              "min": "Country must be at least 2 characters long."
+            },
+            "street": {
+              "required": "Street is a required value",
+              "min": "Street must be at least 2 characters long."
+            },
+            "house": {
+              "required": "House number is a required value",
+              "min": "House number must be at least 1 character long."
+            },
+            "city": {
+              "required": "City is a required value",
+              "min": "City must be at least 2 characters long."
+            },
+            "state": {
+              "required": "State is a required value",
+              "min": "State must be at least 2 characters long."
+            },
+            "zip": {
+              "required": "Zip code is a required value",
+              "min": "Zip code must be at least 2 characters long."
+            },
+            "utility": {
+              "required": "Utiilty bill is a required value",
+              "min": "Utiilty bill must be at least 2 characters long."
+            }
+          },
+          "notification": {
+            "success": "Changes submitted for verification!",
+            "error": "Something went wrong"
+          }
+        }
+      },
+      "directors": {
+        "onboard": {
+          "title": "Directors onboard",
+          "button": {
+            "remove": "Remove"
+          },
+          "remove_director": {
+            "title": "Remove director?",
+            "description": "Are you sure you want to remove this director?",
+            "form": {
+              "button": {
+                "submit": "Remove",
+                "cancel": "Cancel"
+              }
+            },
+            "notification": {
+              "success": "Director removed!",
+              "error": "Something went wrong"
+            }
+          }
+        },
+        "invited": {
+          "title": "Invited directors",
+          "empty": "No pending invite!",
+          "button": {
+            "invite": "Invite director",
+            "cancel": "Cancel invite",
+            "resend": "Resend invite"
+          },
+          "status": {
+            "pending": "Pending",
+            "declined": "Declined"
+          },
+          "invite_director": {
+            "title": "Invite director",
+            "description": "Directors must have at least 20% stake in the company.",
+            "form": {
+              "first_name": {
+                "label": "First name",
+                "placeholder": "Enter director's first name"
+              },
+              "last_name": {
+                "label": "Last name",
+                "placeholder": "Enter director's last name"
+              },
+              "email": {
+                "label": "Email address",
+                "placeholder": "Enter director's email"
+              },
+              "button": {
+                "submit": "Send invite",
+                "cancel": "Cancel"
+              }
+            },
+            "validation": {
+              "first_name": {
+                "required": "First name is a required value",
+                "min": "First name must be at least 2 characters long."
+              },
+              "last_name": {
+                "required": "Last name is a required value",
+                "min": "Last name must be at least 2 characters long."
+              },
+              "email": {
+                "required": "Email address is a required value",
+                "invalid": "Enter a valid email address"
+              }
+            },
+            "notification": {
+              "success": "Changes saved!",
+              "error": "Something went wrong"
+            }
+          },
+          "resend_invite": {
+            "title": "Resend invite?",
+            "description": "Are you sure you want to send a reminder to this director?",
+            "form": {
+              "button": {
+                "submit": "Resend invite",
+                "cancel": "Cancel"
+              }
+            },
+            "notification": {
+              "success": "Invite resent!",
+              "error": "Something went wrong"
+            }
+          },
+          "cancel_invite": {
+            "title": "Cancel invite?",
+            "description": "Are you sure you want to cancel this invitation?",
+            "form": {
+              "button": {
+                "submit": "Cancel invite",
+                "cancel": "Cancel"
+              }
+            },
+            "notification": {
+              "success": "Invite cancelled!",
+              "error": "Something went wrong"
+            }
+          }
+        }
+      }
+    },
+    "personal": {
+      "title": "Personal settings",
+      "profile": {
+        "title": "Profile",
+        "name": "Name",
+        "email_address": "Email address",
+        "mobile_number": "Mobile number",
+        "button": {
+          "update": "Update profile"
+        },
+        "update_profile": {
+          "title": "Update profile",
+          "form": {
+            "first_name": {
+              "label": "First name",
+              "placeholder": ""
+            },
+            "last_name": {
+              "label": "Last name",
+              "placeholder": ""
+            },
+            "mobile_number": {
+              "label": "Mobile number",
+              "placeholder": ""
+            },
+            "email_address": {
+              "label": "Email address",
+              "placeholder": ""
+            },
+            "button": {
+              "submit": "Save changes",
+              "cancel": "Cancel"
+            }
+          },
+          "validation": {
+            "first_name": {
+              "required": "First name is a required value",
+              "min": "First name must be at least 2 characters long."
+            },
+            "last_name": {
+              "required": "Last name is a required value",
+              "min": "Last name must be at least 2 characters long."
+            },
+            "email_address": {
+              "required": "Email address is a required value",
+              "invalid": "Enter a valid email address"
+            },
+            "mobile_number": {
+              "required": "Mobile number is a required value.",
+              "invalid": "Mobile number must be a valid phone number",
+              "not_supported": "We do not support this country"
+            }
+          },
+          "notification": {
+            "success": "Changes saved!",
+            "error": "Something went wrong"
+          }
+        }
+      },
+      "security": {
+        "title": "Security",
+        "password": "Password",
+        "pin": "PIN",
+        "button": {
+          "change_password": "Change password",
+          "change_pin": "Change pin"
+        },
+        "change_password": {
+          "title": "Change password",
+          "form": {
+            "current_password": {
+              "label": "Current password"
+            },
+            "new_password": {
+              "label": "Enter new password"
+            },
+            "button": {
+              "submit": "Change password",
+              "cancel": "Cancel"
+            }
+          },
+          "validation": {
+            "current_password": {
+              "required": "Current password is a required value",
+              "min": "Current password must be at least 2 characters long."
+            },
+            "new_password": {
+              "required": "New password is a required value",
+              "min": "New password must be at least 2 characters long.",
+              "number": "New password must contain at least one number.",
+              "case": "New password must contain both uppercase and lowercase letters.",
+              "special_character": "New password must contain at least one special character."
+            }
+          },
+          "notification": {
+            "success": "Changes saved!",
+            "error": "Something went wrong"
+          }
+        },
+        "change_pin": {
+          "title": "Change PIN",
+          "form": {
+            "current_pin": {
+              "label": "Current PIN",
+              "forgot_pin_link": "Forgot PIN? Reset"
+            },
+            "new_pin": {
+              "label": "New PIN"
+            },
+            "confirm_new_pin": {
+              "label": "Confirm new PIN"
+            },
+            "button": {
+              "submit": "Change PIN",
+              "cancel": "Cancel"
+            }
+          },
+          "validation": {
+            "current_pin": {
+              "required": "Current PIN is a required value"
+            },
+            "new_pin": {
+              "required": "New PIN is a required value"
+            },
+            "confirm_new_pin": {
+              "required": "Confirm new PIN is a required value",
+              "no_match": "PIN does not match"
+            }
+          },
+          "notification": {
+            "success": "Changes saved!",
+            "error": "Something went wrong"
+          }
+        },
+        "reset_pin": {
+          "title": "Reset PIN",
+          "description": "Enter the 6-digit PIN we sent to {email}",
+          "form": {
+            "new_pin": {
+              "label": "New PIN"
+            },
+            "button": {
+              "submit": "Reset PIN",
+              "cancel": "Cancel"
+            }
+          },
+          "validation": {
+            "new_pin": {
+              "required": "New PIN is a required value"
+            }
+          },
+          "notification": {
+            "success": "Changes saved!",
+            "error": "Something went wrong"
+          }
+        }
+      }
+    },
+    "business_verification": {
+      "title": "Verify your business",
+      "description": "Complete your KYB to enable transactions on Brydge.",
+      "button": {
+        "cancel": "Do this later",
+        "back": "Back",
+        "get_started": "Get started"
+      },
+      "steps": {
+        "business_type": {
+          "title": "Business type",
+          "description": "Type of business and industry"
+        },
+        "business_address": {
+          "title": "Business address",
+          "description": "Location of your business"
+        },
+        "business_details": {
+          "title": "Business details",
+          "description": "Name of business, relevant documents"
+        },
+        "ownership_details": {
+          "title": "Ownership details",
+          "description": "Details of the owner/director of the business"
+        },
+        "bank_account": {
+          "title": "Link your bank account",
+          "description": "Your bank details"
+        },
+        "review_finish": {
+          "title": "Review and finish"
+        }
+      },
+      "business_address": {
+        "title": "Verify your business' location",
+        "description": "Provide the location and country of your business",
+        "form": {
+          "country": {
+            "label": "Country",
+            "placeholder": "Select country"
+          },
+          "address_line1": {
+            "label": "Address line 1",
+            "placeholder": "Enter address line 1"
+          },
+          "address_line2": {
+            "label": "Address line 2",
+            "placeholder": "Enter address line 2"
+          },
+          "city": {
+            "label": "City",
+            "placeholder": "Enter city"
+          },
+          "state": {
+            "label": "State",
+            "placeholder": "Select state"
+          },
+          "postal_code": {
+            "label": "Postal code",
+            "placeholder": "Enter postal code"
+          },
+          "button": {
+            "submit": "Next",
+            "cancel": "Back"
+          }
+        },
+        "validation": {
+          "country": {
+            "required": "Country is a required value",
+            "min": "Country must be at least 2 characters long."
+          },
+          "address_line1": {
+            "required": "Address line 1 is a required value",
+            "min": "Address line 1 must be at least 2 characters long."
+          },
+          "address_line2": {
+            "required": "Address line 2 is a required value",
+            "min": "Address line 2 must be at least 2 characters long."
+          },
+          "city": {
+            "required": "City is a required value",
+            "min": "City must be at least 2 characters long."
+          },
+          "state": {
+            "required": "State is a required value",
+            "min": "State must be at least 2 characters long."
+          },
+          "postal_code": {
+            "required": "Postal code is a required value",
+            "min": "Postal code must be at least 2 characters long."
+          }
+        },
+        "notification": {
+          "success": "Success!",
+          "error": "Something went wrong"
+        }
+      },
+      "business_details": {
+        "title": "Verify your business details",
+        "description": "Name of your business, and your legals documents.",
+        "form": {
+          "business_name": {
+            "label": "Business name",
+            "placeholder": "Enter business name"
+          },
+          "certificate": {
+            "label": "Upload your Corporate Affairs Commission (CAC) business certificate",
+            "placeholder": ""
+          },
+          "reg_number": {
+            "label": "Registration Number",
+            "placeholder": "",
+            "hint": "As it appears on the document."
+          },
+          "tin": {
+            "label": "Tax Identification Number",
+            "placeholder": ""
+          },
+          "mou": {
+            "label": "Memorandum of understanding (MERMAT)",
+            "placeholder": ""
+          },
+          "status_report": {
+            "label": "Status report",
+            "placeholder": ""
+          },
+          "utility": {
+            "label": "Utility bill",
+            "placeholder": "Select preferred type"
+          },
+          "button": {
+            "submit": "Next",
+            "cancel": "Back"
+          }
+        },
+        "validation": {
+          "business_name": {
+            "required": "Business name is a required value",
+            "min": "Business name must be at least 2 characters long."
+          },
+          "certificate": {
+            "required": "Certificate is a required value",
+            "min": "Certificate must be at least 2 characters long."
+          },
+          "reg_number": {
+            "required": "Registration number is a required value",
+            "min": "Registration number must be at least 2 characters long."
+          },
+          "tin": {
+            "required": "Tax Identification Number is a required value",
+            "min": "Tax Identification Number must be at least 2 characters long."
+          },
+          "mou": {
+            "required": "Memorandum of understanding is a required value",
+            "min": "Memorandum of understanding must be at least 2 characters long."
+          },
+          "status_report": {
+            "required": "Status report is a required value",
+            "min": "Status report must be at least 2 characters long."
+          },
+          "utility": {
+            "required": "Utiilty bill is a required value",
+            "min": "Utiilty bill must be at least 2 characters long."
+          }
+        },
+        "notification": {
+          "success": "Success!",
+          "error": "Something went wrong"
+        }
+      },
+      "ownership_details": {
+        "title": "Verify your ownership information",
+        "description": "Brydge collects this information to verify the identity of the owner and issue virtual accounts.",
+        "radio_option": {
+          "label": "Do you have details of the director of this business e.g BVN, ID documents, Date of birth, etc?",
+          "yes": "Yes",
+          "no": "No"
+        },
+        "details_exist": {
+          "form": {
+            "checkbox": {
+              "label": "Same as personal details"
+            },
+            "first_name": {
+              "label": "First name",
+              "placeholder": "Enter the director's first name"
+            },
+            "last_name": {
+              "label": "Last name",
+              "placeholder": "Enter the director's last name",
+              "hint": "Enter your name exactly as it is in your registered government issued means of identification."
+            },
+            "mobile_number": {
+              "label": "Mobile number",
+              "placeholder": ""
+            },
+            "email": {
+              "label": "Email address",
+              "placeholder": "Enter the director's email address"
+            },
+            "dob": {
+              "label": "Date of birth",
+              "placeholder": "DD/MM/YYYY"
+            },
+            "gender": {
+              "label": "Gender (optional)",
+              "placeholder": "Select gender"
+            },
+            "country": {
+              "label": "Country",
+              "placeholder": "Please specify"
+            },
+            "id": {
+              "label": "ID Document",
+              "placeholder": "Select preferred type"
+            },
+            "id_front": {
+              "label": "Front of ID",
+              "placeholder": ""
+            },
+            "id_back": {
+              "label": "Back of ID",
+              "placeholder": ""
+            },
+            "id_number": {
+              "label": "ID Number",
+              "placeholder": "Enter the uploaded document's ID number",
+              "hint": "As it appears on the document."
+            },
+            "bvn": {
+              "label": "Bank verification number (BVN)",
+              "placeholder": "Enter the director's BVN",
+              "hint": "We need your BVN to issue you a wallet on brydge.",
+              "info": "Can't remember your BVN? Dial *565*0# from the phone number registered to your BVN."
+            },
+            "button": {
+              "submit": "Next",
+              "cancel": "Back"
+            }
+          },
+          "validation": {
+            "first_name": {
+              "required": "First name is a required value",
+              "min": "First name must be at least 2 characters long."
+            },
+            "last_name": {
+              "required": "Last name is a required value",
+              "min": "Last name must be at least 2 characters long."
+            },
+            "mobile_number": {
+              "required": "Mobile number is a required value.",
+              "invalid": "Mobile number must be a valid phone number",
+              "not_supported": "We do not support this country"
+            },
+            "email": {
+              "required": "Email address is a required value",
+              "invalid": "Enter a valid email address"
+            },
+            "dob": {
+              "required": "Date of birth is a required value",
+              "inFuture": "Date of birth must be in the past."
+            },
+            "gender": {
+              "required": "Gender is a required value",
+              "min": "Gender must be at least 2 characters long."
+            },
+            "country": {
+              "required": "Country is a required value",
+              "min": "Country must be at least 2 characters long."
+            },
+            "id": {
+              "required": "ID is a required value",
+              "min": "ID must be at least 2 characters long."
+            },
+            "id_front": {
+              "required": "Front of ID is a required value",
+              "min": "Front of ID must be at least 2 characters long."
+            },
+            "id_back": {
+              "required": "Back of ID is a required value",
+              "min": "Back of ID must be at least 2 characters long."
+            },
+            "id_number": {
+              "required": "ID Number is a required value",
+              "min": "ID Number must be at least 2 characters long."
+            },
+            "bvn": {
+              "required": "BVN is a required value",
+              "min": "BVN must be at least 2 characters long."
+            }
+          },
+          "notification": {
+            "success": "Success!",
+            "error": "Something went wrong"
+          }
+        },
+        "invite_director": {
+          "title": "Invite Director",
+          "description": "Directors must have at least 20% stake in the company.",
+          "prompt_invite": "Do you have more directors in your company? Use the button below to invite them to join and update their information",
+          "form": {
+            "first_name": {
+              "label": "First name",
+              "placeholder": ""
+            },
+            "last_name": {
+              "label": "Last name",
+              "placeholder": ""
+            },
+            "email": {
+              "label": "Email address",
+              "placeholder": ""
+            },
+            "button": {
+              "submit": "Send invite",
+              "cancel": "Cancel invite",
+              "more": "Invite more"
+            }
+          },
+          "validation": {
+            "first_name": {
+              "required": "First name is a required value",
+              "min": "First name must be at least 2 characters long."
+            },
+            "last_name": {
+              "required": "Last name is a required value",
+              "min": "Last name must be at least 2 characters long."
+            },
+            "email": {
+              "required": "Email address is a required value",
+              "invalid": "Enter a valid email address"
+            }
+          },
+          "button": {
+            "cancel_invite": "Cancel invite"
+          },
+          "notification": {
+            "success": "Changes saved!",
+            "error": "Something went wrong"
+          }
+        }
+      },
+      "bank_account": {
+        "title": "Link your bank account",
+        "description": "Add your existing bank account to brydge.",
+        "button": {
+          "link": "Link your bank account",
+          "skip": "Skip for now",
+          "back": "Back",
+          "next": "Next"
+        }
+      },
+      "review_finish": {
+        "title": "Review and finish up",
+        "description": "You're almost ready to get started with Brydge. Take a moment to review and confirm your information.",
+        "business_details": {
+          "title": "Business details",
+          "business_name": "Business name",
+          "role": "Role",
+          "industry": "Industry",
+          "address": "Address",
+          "others": "Other information provided"
+        },
+        "ownership_details": {
+          "title": "Ownership details",
+          "business_representative": "Business representative",
+          "born": "Born",
+          "others": "Other information provided",
+          "bvn": "BVN",
+          "phone": "Phone",
+          "nationality": "Nationality"
+        },
+        "bank_details": {
+          "title": "Bank details",
+          "account_number": "Account number"
+        },
+        "button": {
+          "back": "Back",
+          "submit": "Agree and submit"
+        }
+      },
+      "awaiting_approval": {
+        "title": "Awaiting approval",
+        "description": "Your documents have been submitted, and your account is now awaiting approval. You will be notified when your account is approved.",
+        "button": {
+          "submit": "Okay, got it."
+        }
+      }
+    }
+  }
+}

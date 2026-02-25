@@ -1,0 +1,22 @@
+[
+  {
+    "amount": 28410,
+    "period": 30,
+    "label": "More than 30 days overdue"
+  },
+  {
+    "amount": 3492,
+    "period": 14,
+    "label": "14 to 30 days overdue"
+  },
+  {
+    "amount": 9000,
+    "period": 7,
+    "label": "7 to 14 days overdue"
+  },
+  {
+    "amount": 2948,
+    "period": "0",
+    "label": "Not yet past due"
+  }
+]

@@ -1,0 +1,161 @@
+[
+  {
+    "id": "3cbf11d2-fcfa-4431-b34a-f93558bae239",
+    "name": "John Doe",
+    "email": "johndoe@gmail.com",
+    "phoneNumber": null,
+    "country": "Nigeria",
+    "countryCode": "+234",
+    "reference": "cu3901KLWE563",
+    "billingAddress": {
+      "city": "Ikeja",
+      "state": "Lagos",
+      "houseNumber": "46",
+      "street": "Apaja Street",
+      "country": "Nigeria",
+      "addressLine1": "46 Apaja Street, Ikeja Lagos",
+      "zipCode": "10001"
+    },
+    "shippingAddress": {
+      "city": "Ikeja",
+      "state": "Lagos",
+      "houseNumber": "46",
+      "street": "Apaja Street",
+      "country": "Nigeria",
+      "addressLine1": "46 Apaja Street, Ikeja Lagos",
+      "zipCode": "10001"
+    },
+    "createdAt": "2025-03-08T11:41:28.506Z",
+    "type": "individual",
+    "isArchived": false,
+    "invoices": {
+      "invoices": [
+        {
+          "invoiceNumber": "INV093",
+          "id": "nerjkner98",
+          "totalAmount": "938408",
+          "status": "PAID",
+          "createdAt": "2025-03-08T11:41:28.506Z"
+        }
+      ],
+      "sums": {
+        "PAID": 78000,
+        "UNPAID": 47000,
+        "OVERDUE": 3400000,
+        "DRAFT": 120849
+      },
+      "counts": {
+        "PAID": 3,
+        "UNPAID": 4,
+        "OVERDUE": 1,
+        "DRAFT": 4
+      }
+    }
+  },
+  {
+    "id": "3cbf11d2-fcfa-4431-b34a-f93558bae542",
+    "name": "Ann Tesse",
+    "email": "johndoe@gmail.com",
+    "phoneNumber": null,
+    "country": "Nigeria",
+    "countryCode": "+234",
+    "reference": "cu3901KLWE563",
+    "billingAddress": {
+      "city": "Ikeja",
+      "state": "Lagos",
+      "houseNumber": "46",
+      "street": "Apaja Street",
+      "country": "Nigeria",
+      "addressLine1": "46 Apaja Street, Ikeja Lagos",
+      "zipCode": "10001"
+    },
+    "shippingAddress": {
+      "city": "Ikeja",
+      "state": "Lagos",
+      "houseNumber": "46",
+      "street": "Apaja Street",
+      "country": "Nigeria",
+      "addressLine1": "46 Apaja Street, Ikeja Lagos",
+      "zipCode": "10001"
+    },
+    "createdAt": "2025-03-08T11:41:28.506Z",
+    "type": "individual",
+    "isArchived": false,
+    "invoices": {
+      "invoices": [
+        {
+          "invoiceNumber": "INV093",
+          "id": "nerjkner98",
+          "totalAmount": "938408",
+          "status": "PAID",
+          "createdAt": "2025-03-08T11:41:28.506Z"
+        }
+      ],
+      "sums": {
+        "PAID": 78000,
+        "UNPAID": 47000,
+        "OVERDUE": 3400000,
+        "DRAFT": 120849
+      },
+      "counts": {
+        "PAID": 3,
+        "UNPAID": 4,
+        "OVERDUE": 1,
+        "DRAFT": 4
+      }
+    }
+  },
+  {
+    "id": "3cbf11d2-fcfa-4431-b34a-f93558bae557",
+    "name": "Mark Doe",
+    "email": "johndoe@gmail.com",
+    "phoneNumber": null,
+    "country": "Nigeria",
+    "countryCode": "+234",
+    "reference": "cu3901KLWE563",
+    "billingAddress": {
+      "city": "Ikeja",
+      "state": "Lagos",
+      "houseNumber": "46",
+      "street": "Apaja Street",
+      "country": "Nigeria",
+      "addressLine1": "46 Apaja Street, Ikeja Lagos",
+      "zipCode": "10001"
+    },
+    "shippingAddress": {
+      "city": "Ikeja",
+      "state": "Lagos",
+      "houseNumber": "46",
+      "street": "Apaja Street",
+      "country": "Nigeria",
+      "addressLine1": "46 Apaja Street, Ikeja Lagos",
+      "zipCode": "10001"
+    },
+    "createdAt": "2025-03-08T11:41:28.506Z",
+    "type": "individual",
+    "isArchived": false,
+    "invoices": {
+      "invoices": [
+        {
+          "invoiceNumber": "INV093",
+          "id": "nerjkner98",
+          "totalAmount": "938408",
+          "status": "PAID",
+          "createdAt": "2025-03-08T11:41:28.506Z"
+        }
+      ],
+      "sums": {
+        "PAID": 78000,
+        "UNPAID": 47000,
+        "OVERDUE": 3400000,
+        "DRAFT": 120849
+      },
+      "counts": {
+        "PAID": 3,
+        "UNPAID": 4,
+        "OVERDUE": 1,
+        "DRAFT": 4
+      }
+    }
+  }
+]

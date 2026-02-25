@@ -1,0 +1,86 @@
+name: Deploy to Staging
+
+on:
+  push:
+    branches:
+      - devdev
+
+env:
+  AWS_REGION: ${{ secrets.AWS_REGION }}
+  AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+  AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+  ECR_REPOSITORY: brydgehq/app-frontend
+  EKS_CLUSTER_NAME: app-frontend-staging-cluster
+
+jobs:
+  run-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Cypress run
+        uses: cypress-io/github-action@v6
+        timeout-minutes: 10
+        env:
+          CYPRESS_baseUrl: 'http://localhost:3000'
+        with:
+          build: npm run build
+          start: npm start
+          wait-on: 'http://localhost:3000'
+
+      - name: Store test error screenshots
+        uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: test-screenshots
+          if-no-files-found: error
+          path: test/screenshots
+
+      - name: Store test video captures
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: test-videos
+          path: test/videos
+
+  deploy:
+    needs: run-tests
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Configure AWS credentials
+        uses: aws-actions/configure-aws-credentials@v1
+        with:
+          aws-access-key-id: ${{ env.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ env.AWS_SECRET_ACCESS_KEY }}
+          aws-region: ${{ env.AWS_REGION }}
+
+      - name: Login to Amazon ECR
+        id: login-ecr
+        uses: aws-actions/amazon-ecr-login@v1
+
+      - name: Build and push Docker image
+        env:
+          ECR_REGISTRY: ${{ steps.login-ecr.outputs.registry }}
+          IMAGE_TAG: staging-${{ github.sha }}
+        run: |
+          docker build -t $ECR_REGISTRY/$ECR_REPOSITORY:$IMAGE_TAG .
+          docker push $ECR_REGISTRY/$ECR_REPOSITORY:$IMAGE_TAG
+
+      - name: Update kube config
+        run: aws eks update-kubeconfig --name $EKS_CLUSTER_NAME --region $AWS_REGION
+
+      - name: Deploy to EKS (Staging)
+        env:
+          ECR_REGISTRY: ${{ steps.login-ecr.outputs.registry }}
+          IMAGE_TAG: staging-${{ github.sha }}
+        run: |
+          envsubst < deployment/kubernetes/deployment_staging.yaml | kubectl apply -f -
+          kubectl apply -f deployment/kubernetes/services/load_balancer.yaml
+
+      - name: Verify Deployment
+        run: kubectl rollout status deployment/app-frontend-deployment

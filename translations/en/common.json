@@ -1,0 +1,40 @@
+{
+  "common": {
+    "select": {
+      "search": "Search...",
+      "placeholder": "Choose option(s)",
+      "select_all": "Select all",
+      "no_result": "No results found"
+    },
+    "payment_methods": {
+      "bank_transfer": "Bank transfer",
+      "mobile_money": "Mobile money"
+    },
+    "file_input": {
+      "click": "Click to",
+      "upload": "upload",
+      "drag_drop": "or drag and drop",
+      "accept": "PNG, JPG or PDF (max. 5mb)"
+    },
+    "account_balance": "Account balance",
+    "account_number": "Account Number",
+    "bank_name": "Bank Name",
+    "account_name": "Account Name",
+    "bank_account": "Bank account",
+    "button": {
+      "back": "Back",
+      "view": "View"
+    },
+    "media_viewer_modal": {
+      "title": "Document",
+      "error": "Failed to load document",
+      "view": "View"
+    },
+    "agreement": {
+      "click": "By clicking submit, I acknowledge and agree to the",
+      "terms": "Terms of service",
+      "identify": "of the company identified above, that I am authorized to do so on behalf of the company, and that I have reviewed the terms of the",
+      "privacy_policy": "Brydge Privacy Policy"
+    }
+  }
+}

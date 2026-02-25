@@ -1,0 +1,226 @@
+{
+  "buy_dealroom": {
+    "title": "Buy",
+    "description": "Send out a request for quote to purchase products",
+    "new_request_btn": "Make a new request",
+    "requests_table": {
+      "columns": {
+        "description": "Description",
+        "quantity": "Quantity",
+        "category": "Category",
+        "date_sent": "Date sent",
+        "expiry_date": "Expiry date",
+        "responses": "Responses",
+        "status": "Status",
+        "action": "Action"
+      },
+      "empty": {
+        "title": "No requests",
+        "description": "Click the button above to make a new request"
+      },
+      "status": {
+        "open": "open",
+        "closed": "closed",
+        "negotiating": "negotiating",
+        "expired": "expired"
+      },
+      "action": {
+        "view": "View"
+      }
+    },
+    "new_request": {
+      "title": "Send RFQ",
+      "form": {
+        "details": {
+          "label": "Details",
+          "placeholder": "Enter description"
+        },
+        "quantity": {
+          "label": "Quantity"
+        },
+        "measurement": {
+          "label": "Measurement",
+          "placeholder": "Select option"
+        },
+        "shipping_terms": {
+          "label": "Shipping terms",
+          "placeholder": "Select option"
+        },
+        "payment_terms": {
+          "label": "Payment terms",
+          "placeholder": "Select option"
+        },
+        "expiry_date": {
+          "label": "Expiry date"
+        },
+        "keywords": {
+          "label": "Keywords",
+          "placeholder": "Separate with comma"
+        }
+      },
+      "list_options": {
+        "measurements": {
+          "bags": "Bags",
+          "boxes": "Boxes",
+          "kilograms": "Kilograms",
+          "tonnes": "Tonnes",
+          "pieces": "Pieces"
+        },
+        "shipping_options": {
+          "door_delivery": "Door delivery",
+          "duty_paid_delivery": "Duty paid delivery",
+          "free_onboard": "Free onboard",
+          "free_alongside_delivery": "Free alongside delivery",
+          "cost_insurance_freight": "Cost, insurance & freight"
+        },
+        "payment_options": {
+          "part_payment": "Part payment",
+          "escrow": "Escrow service"
+        }
+      },
+      "validation": {
+        "description": {
+          "required": "Quote description is a required value",
+          "min": "Quote description must be at least 2 characters long"
+        },
+        "quantity": {
+          "required": "Quantity is a required value",
+          "invalid": "Quantity must contain only digits and cannot be 0"
+        },
+        "measurement": {
+          "required": "Measurement is a required value"
+        },
+        "shipping_terms": {
+          "required": "Shipping terms is a required value"
+        },
+        "payment_terms": {
+          "required": "Payment terms is a required value"
+        },
+        "expiry_date": {
+          "invalid": "Expiry date cannot be in the past"
+        },
+        "keywords": {
+          "required": "Kindly add at least one keyword"
+        }
+      },
+      "button": {
+        "cancel": "Cancel",
+        "send_request": "Send request"
+      }
+    },
+    "request_details": {
+      "title": "Request details",
+      "breadcrumbs": {
+        "buy": "Buy",
+        "request_details": "Request"
+      },
+      "tabs": {
+        "request_details": "Request details",
+        "responses": "Responses"
+      },
+      "details": {
+        "quantity": "Quantity",
+        "shipping_terms": "Shipping terms",
+        "payment_terms": "Payment terms",
+        "expiry_date": "Expiry date",
+        "keywords": "Keywords",
+        "details": "Details"
+      },
+      "responses_table": {
+        "title": "Responses",
+        "columns": {
+          "seller_name": "Seller name",
+          "quoted_price": "Quoted price",
+          "quantity": "Quantity",
+          "delivery_time": "Delivery time",
+          "quote_date": "Quote date",
+          "action": {
+            "title": "Action",
+            "view_btn": "View"
+          }
+        }
+      }
+    },
+    "response_details": {
+      "title": "Response details",
+      "breadcrumbs": {
+        "buy": "Buy",
+        "request_details": "Request details",
+        "response": "Response"
+      },
+      "accept_offer_modal": {
+        "title": "Accept offer",
+        "description": "You are about to make payment to this seller, please confirm all terms before continuing",
+        "button": {
+          "pay_later": "Pay later",
+          "pay_now": "Pay now"
+        }
+      },
+      "seller_details": {
+        "title": "Seller details",
+        "msg_seller_btn": "Message seller",
+        "personal_info": {
+          "name": "Name",
+          "country": "Country",
+          "mobile_no": "Mobile number",
+          "email": "Email",
+          "categories": "Categories",
+          "bio": "Bio"
+        }
+      },
+      "request": {
+        "title": "Request details",
+        "details": {
+          "quantity": "Quantity",
+          "shipping_terms": "Shipping terms",
+          "payment_terms": "Payment terms",
+          "expiry_date": "Expiry date",
+          "keywords": "Keywords",
+          "details": "Details"
+        }
+      },
+      "documents": {
+        "tabs": {
+          "documents_sent": "Documents sent",
+          "documents_received": "Documents received"
+        },
+        "table": {
+          "columns": {
+            "document_name": "Document name",
+            "date_sent": "Date sent",
+            "action": {
+              "title": "Action",
+              "view_btn": "View"
+            }
+          }
+        },
+        "send_document_modal": {
+          "title": "Send document",
+          "form": {
+            "name": {
+              "label": "Document name",
+              "placeholder": "Enter the document name"
+            },
+            "document_file": {
+              "label": "Upload document"
+            }
+          },
+          "validation": {
+            "name": {
+              "required": "Document name is a required value",
+              "min": "Document name must be at least 2 characters long"
+            },
+            "document_file": {
+              "required": "Document file is required"
+            }
+          },
+          "button": {
+            "cancel": "Cancel",
+            "submit": "Submit"
+          },
+          "toast": "Document sent successfully!"
+        }
+      }
+    }
+  }
+}

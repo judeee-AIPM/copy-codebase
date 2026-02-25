@@ -1,0 +1,221 @@
+{
+  "customers": {
+    "title": "Customers",
+    "add_customer_btn": "Add customer",
+    "table": {
+      "columns": {
+        "name": "Name",
+        "email": "Email",
+        "mobile": "Mobile number",
+        "created": "Date created",
+        "actions": "Actions"
+      },
+      "empty": {
+        "title": "No customer",
+        "description": "Click the button below to add your first customer",
+        "button": "Add customer"
+      },
+      "action_btns": {
+        "edit_customer": "Edit customer",
+        "delete_customer": "Delete customer"
+      }
+    },
+    "add_customer": {
+      "title": "Add customer",
+      "form": {
+        "fields": {
+          "customer_details": "Customer details",
+          "billing_information": "Billing information",
+          "customer_type": {
+            "title": "Customer type",
+            "options": {
+              "individual": "Individual",
+              "business": "Business"
+            }
+          },
+          "customer_name": {
+            "label": "Name",
+            "placeholder": "John Doe"
+          },
+          "customer_email": {
+            "label": "Email address",
+            "placeholder": "Johndoe@example.com"
+          },
+          "customer_phone": {
+            "label": "Mobile number"
+          },
+          "billing_address": {
+            "title": "Billing address",
+            "country": {
+              "placeholder": "Select country"
+            },
+            "address_line1": {
+              "placeholder": "Address line1"
+            },
+            "address_line2": {
+              "placeholder": "Address_line2"
+            },
+            "city": {
+              "placeholder": "Enter city"
+            },
+            "state": {
+              "placeholder": "State"
+            },
+            "postal_code": {
+              "placeholder": "ZIP (001001)"
+            }
+          },
+          "shipping_address": {
+            "title": "Shipping address",
+            "same_as_billing": "Same as billing address"
+          }
+        },
+        "validation": {
+          "name": {
+            "required": "Name is a required value"
+          },
+          "email": {
+            "required": "Email address is a required value"
+          },
+          "mobile": {
+            "required": "Mobile number is a required value.",
+            "invalid": "Mobile number must be a valid phone number",
+            "not_supported": "We do not support this country"
+          },
+          "business": {
+            "required": "Business is a required value",
+            "invalid": "Business ID must be a valid UUID"
+          },
+          "billing_address": {
+            "address_line1": {
+              "required": "Address Line 1 is a required value"
+            },
+            "address_line2": {
+              "optional": "Address Line 2 is optional"
+            },
+            "city": {
+              "required": "City is a required value"
+            },
+            "state": {
+              "required": "State is a required value"
+            },
+            "postal_code": {
+              "required": "Postal code is a required value",
+              "format": "Postal code must be valid"
+            },
+            "country": {
+              "required": "Country is a required value"
+            },
+            "address_type": {
+              "required": "Address type is required",
+              "invalid": "Address type must be 'billing'",
+              "must_be_billing": "Address type must be 'billing'"
+            }
+          },
+          "shipping_address": {
+            "address_line1": {
+              "required": "Address Line 1 is a required value"
+            },
+            "address_line2": {
+              "optional": "Address Line 2 is optional"
+            },
+            "city": {
+              "required": "City is a required value"
+            },
+            "state": {
+              "required": "State is a required value"
+            },
+            "postal_code": {
+              "required": "Postal code is a required value",
+              "format": "Postal code must be valid"
+            },
+            "country": {
+              "required": "Country is a required value"
+            },
+            "address_type": {
+              "required": "Address type is required",
+              "invalid": "Address type must be 'shipping'",
+              "must_be_billing": "Address type must be 'shipping'"
+            }
+          }
+        },
+        "button": {
+          "back": "Back",
+          "add_customer": "Add customer",
+          "save_customer": "Save customer"
+        }
+      },
+      "toast": {
+        "add_success": "Customer added successfully 🎉",
+        "edit_success": "Customer modified successfully 🎉"
+      }
+    },
+    "edit_customer": {
+      "title": "Edit customer"
+    },
+    "customer_details": {
+      "breadcrumb": {
+        "customers": "Customers"
+      },
+      "customer_details": "Customer details",
+      "customer_since": "Customer since",
+      "customer_id": "Customer ID",
+      "customer_type": "Customer type",
+      "customer_email": "Email address",
+      "customer_phone": {
+        "title": "Mobile number",
+        "not_provided": "Mobile number not provided"
+      },
+      "id_copied": "Customer ID copied 🎉",
+      "not_provided": "Not provided",
+      "address": {
+        "title": "Address",
+        "billing_address": "Billing address",
+        "shipping_details": "Shipping details"
+      },
+      "button": {
+        "create_invoice": "Create invoice"
+      },
+      "invoices": {
+        "table": {
+          "columns": {
+            "due_date": "Due Date",
+            "amount": "Amount",
+            "balance_due": "Balance Due",
+            "status": "Status"
+          },
+          "empty": {
+            "title": "No invoice",
+            "button": "Create invoice"
+          }
+        },
+        "header": {
+          "paid": "Paid",
+          "unpaid": "Unpaid",
+          "overdue": "Overdue",
+          "total_paid": "Total paid"
+        }
+      },
+      "actions": {
+        "account": "Account",
+        "edit_information": "Edit customer",
+        "delete_customer": "Delete customer"
+      },
+      "delete_customer_modal": {
+        "title": "Delete customer?",
+        "description": "This will permanently remove the customer's information. Past payments or invoices associated with the customer will still remain. This action cannot be undone.",
+        "button": {
+          "delete_customer": "Delete customer",
+          "cancel": "Cancel"
+        },
+        "toast": {
+          "success": "Customer deleted successfully 🎉"
+        }
+      },
+      "tabs": {
+        "details": "Details",
+        "invoices": "Invoices"
+      }
+    }
+  }
+}

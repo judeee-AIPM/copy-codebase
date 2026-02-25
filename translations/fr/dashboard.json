@@ -1,0 +1,33 @@
+{
+  "dashboard": {
+    "sidebar": {
+      "overview": "Aperçu",
+      "payment": "Paiements",
+      "wallets": "Portefeuilles",
+      "invoices": "Factures",
+      "customers": "Clients",
+      "vendors": "Vendeurs",
+      "dealroom": {
+        "title": "Salle des marchés",
+        "buy": "Acheter",
+        "sell": "Vendre"
+      },
+      "trade_finance": "Financement commercial"
+    },
+    "quick_actions": {
+      "label": "Actions rapides",
+      "send_money": "Envoyer de l'argent",
+      "fund_account": "Compte de fonds",
+      "create_invoice": "Créer une facture",
+      "add_customer": "Ajouter le client"
+    },
+    "user_nav": {
+      "id": "IDENTIFIANT",
+      "personal_settings": "Paramètres personnels",
+      "business_settings": "Paramètres d'entreprise",
+      "signout": "se déconnecter",
+      "plan": "Plan",
+      "compliance": "Conformité / vérification des entreprises"
+    }
+  }
+}

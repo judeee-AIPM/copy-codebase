@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1",
+    "products": "Laptop",
+    "qty": 1,
+    "price": 1200,
+    "total": 1200
+  },
+  {
+    "id": "2",
+    "products": "Smartphone",
+    "qty": 2,
+    "price": 800,
+    "total": 1600
+  },
+  {
+    "id": "3",
+    "products": "Headphones",
+    "qty": 3,
+    "price": 150,
+    "total": 450
+  },
+  {
+    "id": "4",
+    "products": "Monitor",
+    "qty": 1,
+    "price": 300,
+    "total": 300
+  },
+  {
+    "id": "5",
+    "products": "Keyboard",
+    "qty": 2,
+    "price": 100,
+    "total": 200
+  }
+]

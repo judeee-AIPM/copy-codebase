@@ -1,0 +1,209 @@
+{
+  "vendors": {
+    "title": "Vendeurs",
+    "add_vendor_btn": "Ajouter le vendeur",
+    "table": {
+      "columns": {
+        "name": "Nom",
+        "email": "E-mail",
+        "currency": "Devise",
+        "created": "Date créée"
+      },
+      "empty": {
+        "title": "Pas de vendeur",
+        "description": "Cliquez sur le bouton ci-dessous pour ajouter votre premier vendeur",
+        "button": "Ajouter le vendeur"
+      }
+    },
+    "add_vendor": {
+      "title": "Ajouter le vendeur",
+      "form": {
+        "vendor_details": "Détails du vendeur",
+        "bank_account": "Compte bancaire",
+        "vendor_types": {
+          "individual": "Individuel",
+          "corporate": "Corporatif"
+        },
+        "fields": {
+          "name": {
+            "label": "Nom",
+            "placeholder": "Entrez le nom de l'entreprise"
+          },
+          "first_name": {
+            "label": "Prénom",
+            "placeholder": "Entrez le prénom"
+          },
+          "last_name": {
+            "label": "Nom de famille",
+            "placeholder": "Entrez le nom de famille"
+          },
+          "email": {
+            "label": "E-mail",
+            "placeholder": "Entrer le courrier électronique"
+          },
+          "bank_name": {
+            "label": "Nom de banque",
+            "select_placeholder": "Sélectionner le nom de la banque",
+            "placeholder": "Entrez le nom de la banque"
+          },
+          "account_number": {
+            "label": "Numéro de compte",
+            "placeholder": "Entrez le numéro de compte"
+          },
+          "payment_method": {
+            "label": "Mode de paiement",
+            "placeholder": "Sélectionner le mode de paiement"
+          },
+          "currency": {
+            "label": "Devise",
+            "placeholder": "Sélectionner la monnaie"
+          },
+          "momo_receiver": {
+            "label": "Numéro de mobile du récepteur"
+          },
+          "swift_code": {
+            "label": "Code rapide",
+            "placeholder": "Entrez le code rapide"
+          },
+          "bic_code": {
+            "label": "Code BIC",
+            "placeholder": "Entrez le code BIC"
+          },
+          "mobile_money_code": {
+            "label": "Opérateur d'argent mobile",
+            "placeholder": "Sélectionnez un opérateur d'argent mobile"
+          },
+          "sort_code": {
+            "label": "Trier le code",
+            "placeholder": "Entrez le code de tri"
+          },
+          "ifsc_code": {
+            "label": "Code IFSC",
+            "placeholder": "Entrez le code IFSC"
+          },
+          "routing_number": {
+            "label": "Numéro de routage",
+            "placeholder": "Entrez le numéro de routage"
+          },
+          "bank_address": {
+            "label": "Adresse bancaire",
+            "placeholder": "Entrez l'adresse bancaire"
+          }
+        },
+        "validation": {
+          "name": {
+            "required": "Le nom est une valeur requise"
+          },
+          "email": {
+            "required": "L'adresse e-mail est une valeur requise"
+          },
+          "bank_name": {
+            "required": "Le nom de la banque est une valeur requise"
+          },
+          "payment_method": {
+            "required": "Le mode de paiement est une valeur requise"
+          },
+          "currency": {
+            "required": "La devise est une valeur requise"
+          },
+          "account_name": {
+            "required": "Le nom du compte est une valeur requise"
+          },
+          "account_number": {
+            "required": "Le numéro de compte est une valeur requise",
+            "length": "Le numéro de compte doit être un minimum de 10 chiffres"
+          },
+          "sort_code": {
+            "required": "Le code de tri est une valeur requise"
+          },
+          "swift_code": {
+            "required": "Le code rapide est une valeur requise"
+          },
+          "bic_code": {
+            "required": "Le code BIC est une valeur requise"
+          },
+          "routing_number": {
+            "required": "Le numéro de routage est une valeur requise"
+          },
+          "mobile_money_code": {
+            "required": "Le code monétaire mobile est une valeur requise"
+          },
+          "bank_address": {
+            "required": "L'adresse bancaire est une valeur requise"
+          }
+        },
+        "button": {
+          "back": "Dos",
+          "add_vendor": "Ajouter le vendeur",
+          "save_vendor": "Enregistrer le vendeur"
+        },
+        "toast": {
+          "add_vendor_success": "Le vendeur a ajouté avec succès 🎉",
+          "edit_vendor_success": "Le vendeur a modifié avec succès 🎉"
+        }
+      }
+    },
+
+    "edit_vendor": {
+      "title": "Modifier le vendeur"
+    },
+    "vendor_details": {
+      "breadcrumb": {
+        "vendors": "Vendeurs"
+      },
+      "vendor_details": "Détails du vendeur",
+      "vendor_since": "Vendeur depuis",
+      "vendor_id": "ID du vendeur",
+      "vendor_email": "Adresse email",
+      "id_copied": "ID du vendeur copié 🎉",
+      "button": {
+        "create_payment": "Créer un paiement"
+      },
+      "payments": {
+        "table": {
+          "columns": {
+            "date": "Date",
+            "payment_method": "Mode de paiement",
+            "amount": "Montant",
+            "paid_from": "Payé de"
+          },
+          "empty": {
+            "title": "Aucun paiement",
+            "button": "Effectuer un paiement à {{name}}"
+          }
+        },
+        "header": {
+          "total_payments": "Paiements totaux",
+          "total_amount_paid": "Montant total payé"
+        }
+      },
+      "bank_details": {
+        "bank_account": "Compte bancaire",
+        "payment_method": "Mode de paiement",
+        "bank_name": "Nom de banque",
+        "account_name": "Nom du compte",
+        "account_number": "Numéro de compte"
+      },
+      "actions": {
+        "account": "Compte",
+        "edit_information": "Modifier les vendeur",
+        "delete_vendor": "Supprimer le vendeur"
+      },
+      "delete_vendor_modal": {
+        "title": "Supprimer le vendeur?",
+        "description": "Cette action supprimera définitivement les informations du fournisseur. Les paiements antérieurs associés à ce dernier seront conservés. Cette action est irréversible.",
+        "button": {
+          "delete_vendor": "Supprimer le vendeur",
+          "cancel": "Annuler"
+        },
+        "toast": {
+          "success": "Le vendeur a supprimé avec succès 🎉"
+        }
+      },
+      "tabs": {
+        "details": "Détails",
+        "payments": "Historique des paiements"
+      }
+    }
+  }
+}

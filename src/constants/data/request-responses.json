@@ -1,0 +1,82 @@
+[
+  {
+    "id": "16f3f7c3-9dfe-4b42-9849-dad63294dc86",
+    "seller": "GreenHarvest Ltd.",
+    "quotedPrice": "₦150,000",
+    "quantity": "50 bags",
+    "deliveryTime": "3 days",
+    "date": "2025-07-08"
+  },
+  {
+    "id": "a2b4c6d8-e9f0-4a1b-8c2d-1e3f5a7b9c0d",
+    "seller": "AgroSupplies NG",
+    "quotedPrice": "₦1,200,000",
+    "quantity": "10 tonnes",
+    "deliveryTime": "1 week",
+    "date": "2025-07-07"
+  },
+  {
+    "id": "b7c8d9e0-f1a2-4b3c-9d8e-2f4a6b8c0d1e",
+    "seller": "Farmers Direct",
+    "quotedPrice": "₦75,000",
+    "quantity": "500 kilograms",
+    "deliveryTime": "5 days",
+    "date": "2025-07-06"
+  },
+  {
+    "id": "c1d2e3f4-a5b6-4c7d-8e9f-0a1b2c3d4e5f",
+    "seller": "Harvest Hub",
+    "quotedPrice": "₦300,000",
+    "quantity": "100 bags",
+    "deliveryTime": "2 days",
+    "date": "2025-07-05"
+  },
+  {
+    "id": "d6e7f8a9-b0c1-4d2e-9f8a-1b2c3d4e5f6a",
+    "seller": "AgroMart",
+    "quotedPrice": "₦2,500,000",
+    "quantity": "20 tonnes",
+    "deliveryTime": "10 days",
+    "date": "2025-07-04"
+  },
+  {
+    "id": "e8f9a0b1-c2d3-4e5f-8a9b-0c1d2e3f4a5b",
+    "seller": "Sunrise Agro",
+    "quotedPrice": "₦90,000",
+    "quantity": "60 bags",
+    "deliveryTime": "4 days",
+    "date": "2025-07-03"
+  },
+  {
+    "id": "f1a2b3c4-d5e6-4f7a-8b9c-0d1e2f3a4b5c",
+    "seller": "Prime Produce",
+    "quotedPrice": "₦1,800,000",
+    "quantity": "15 tonnes",
+    "deliveryTime": "8 days",
+    "date": "2025-07-02"
+  },
+  {
+    "id": "a3b4c5d6-e7f8-4a9b-8c0d-1e2f3a4b5c6d",
+    "seller": "FreshFields",
+    "quotedPrice": "₦120,000",
+    "quantity": "80 bags",
+    "deliveryTime": "6 days",
+    "date": "2025-07-01"
+  },
+  {
+    "id": "b5c6d7e8-f9a0-4b1c-8d2e-3f4a5b6c7d8e",
+    "seller": "AgroLink",
+    "quotedPrice": "₦60,000",
+    "quantity": "400 kilograms",
+    "deliveryTime": "3 days",
+    "date": "2025-06-30"
+  },
+  {
+    "id": "c7d8e9f0-a1b2-4c3d-9e8f-0a1b2c3d4e5f",
+    "seller": "FarmGate",
+    "quotedPrice": "₦2,000,000",
+    "quantity": "18 tonnes",
+    "deliveryTime": "9 days",
+    "date": "2025-06-29"
+  }
+]

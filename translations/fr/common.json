@@ -1,0 +1,40 @@
+{
+  "common": {
+    "select": {
+      "search": "Recherche...",
+      "placeholder": "Choisissez les options (s)",
+      "select_all": "Sélectionnez tout",
+      "no_result": "Aucun résultat trouvé"
+    },
+    "payment_methods": {
+      "bank_transfer": "Transfert de banque",
+      "mobile_money": "Argent mobile"
+    },
+    "file_input": {
+      "click": "Cliquez pour",
+      "upload": "télécharger",
+      "drag_drop": "ou glisser et laisser tomber",
+      "accept": "PNG, JPG ou PDF (max. 5 Mo)"
+    },
+    "account_balance": "Solde du compte",
+    "account_number": "Numéro de compte",
+    "bank_name": "Nom de banque",
+    "account_name": "Nom du compte",
+    "bank_account": "Compte bancaire",
+    "button": {
+      "back": "Dos",
+      "view": "Voir"
+    },
+    "media_viewer_modal": {
+      "title": "Document",
+      "error": "Échec du chargement du document",
+      "view": "Voir"
+    },
+    "agreement": {
+      "click": "En cliquant sur Soumettre, je reconnais et accepte le",
+      "terms": "Conditions de service",
+      "identify": "de la société identifiée ci-dessus, que je suis autorisé à le faire au nom de la société et que j'ai examiné les termes de la",
+      "privacy_policy": "Politique de confidentialité de Brydge"
+    }
+  }
+}

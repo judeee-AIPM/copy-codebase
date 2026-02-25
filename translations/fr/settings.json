@@ -1,0 +1,787 @@
+{
+  "settings": {
+    "business": {
+      "title": "Paramètres d'entreprise",
+      "tabs": {
+        "details": "Détails",
+        "directors": "Réalisateurs"
+      },
+      "details": {
+        "title": "Détails commerciaux",
+        "business_name": "Nom d'entreprise",
+        "business_type": "Type d'entreprise",
+        "industry": "industrie",
+        "business_address": "Adresse professionnelle",
+        "button": {
+          "update_address": "Adresse de mise à jour",
+          "update_business_details": "Mettre à jour les détails de l'entreprise"
+        },
+        "update_business_details": {
+          "title": "Mettre à jour les détails de l'entreprise",
+          "form": {
+            "business_name": {
+              "label": "Nom d'entreprise",
+              "placeholder": ""
+            },
+            "industry": {
+              "label": "Industrie",
+              "placeholder": ""
+            },
+            "business_type": {
+              "label": "Type d'entreprise",
+              "placeholder": ""
+            },
+            "button": {
+              "submit": "Enregistrer les modifications",
+              "cancel": "Annuler"
+            }
+          },
+          "validation": {
+            "business_name": {
+              "required": "Le nom de l'entreprise est une valeur requise",
+              "min": "Le nom de l'entreprise doit comporter au moins 2 caractères."
+            },
+            "industry": {
+              "required": "L'industrie est une valeur requise",
+              "min": "L'industrie doit comporter au moins 2 caractères."
+            },
+            "business_type": {
+              "required": "Le type d'entreprise est une valeur requise",
+              "min": "Le type d'entreprise doit comporter au moins 2 caractères."
+            }
+          },
+          "notification": {
+            "success": "Modifications soumises pour vérification!",
+            "error": "Quelque chose s'est mal passé"
+          }
+        },
+        "update_business_address": {
+          "title": "Mettre à jour l'adresse de l'entreprise",
+          "form": {
+            "country": {
+              "label": "Pays",
+              "placeholder": "Pays de sélection"
+            },
+            "street": {
+              "label": "Rue",
+              "placeholder": ""
+            },
+            "house": {
+              "label": "Maison no.",
+              "placeholder": ""
+            },
+            "city": {
+              "label": "Ville",
+              "placeholder": ""
+            },
+            "state": {
+              "label": "État",
+              "placeholder": ""
+            },
+            "zip": {
+              "label": "Code postal",
+              "placeholder": ""
+            },
+            "utility": {
+              "label": "Facture de services publics",
+              "upload": "Cliquez pour télécharger",
+              "drag": "faire glisser et laisser tomber",
+              "type": "PNG, JPG ou PDF (max. 5 Mo)",
+              "placeholder": ""
+            },
+            "button": {
+              "submit": "Enregistrer les modifications",
+              "cancel": "Annuler"
+            }
+          },
+          "validation": {
+            "country": {
+              "required": "Le pays est une valeur requise",
+              "min": "Le pays doit comporter au moins 2 caractères."
+            },
+            "street": {
+              "required": "La rue est une valeur requise",
+              "min": "La rue doit contenir au moins 2 caractères."
+            },
+            "house": {
+              "required": "Le numéro de maison est une valeur requise",
+              "min": "Le numéro de maison doit comporter au moins 1 caractère."
+            },
+            "city": {
+              "required": "La ville est une valeur requise",
+              "min": "La ville doit contenir au moins 2 personnages."
+            },
+            "state": {
+              "required": "L'état est une valeur requise",
+              "min": "L'état doit comporter au moins 2 caractères."
+            },
+            "zip": {
+              "required": "Le code postal est une valeur requise",
+              "min": "Le code postal doit comporter au moins 2 caractères."
+            },
+            "utility": {
+              "required": "La facture utiilty est une valeur requise",
+              "min": "UTIILTY Bill doit comporter au moins 2 caractères."
+            }
+          },
+          "notification": {
+            "success": "Modifications soumises pour vérification!",
+            "error": "Quelque chose s'est mal passé"
+          }
+        }
+      },
+      "directors": {
+        "onboard": {
+          "title": "Réalisateurs à bord",
+          "button": {
+            "remove": "Retirer"
+          },
+          "remove_director": {
+            "title": "Supprimer le directeur?",
+            "description": "Êtes-vous sûr de vouloir supprimer ce réalisateur?",
+            "form": {
+              "button": {
+                "submit": "Retirer",
+                "cancel": "Annuler"
+              }
+            },
+            "notification": {
+              "success": "Directeur supprimé!",
+              "error": "Quelque chose s'est mal passé"
+            }
+          }
+        },
+        "invited": {
+          "title": "Réalisateurs invités",
+          "empty": "Aucune invitation en attente!",
+          "button": {
+            "invite": "Directeur d'invitation",
+            "cancel": "Annuler l'invitation",
+            "resend": "Invitation de renvoi"
+          },
+          "status": {
+            "pending": "En attente",
+            "declined": "Refusé"
+          },
+          "invite_director": {
+            "title": "Directeur d'invitation",
+            "description": "Les administrateurs doivent détenir d'au moins 20% dans l'entreprise.",
+            "form": {
+              "first_name": {
+                "label": "Prénom",
+                "placeholder": "Entrez le prénom du réalisateur"
+              },
+              "last_name": {
+                "label": "Nom de famille",
+                "placeholder": "Entrez le nom de famille du réalisateur"
+              },
+              "email": {
+                "label": "Adresse email",
+                "placeholder": "Entrez le courrier électronique du directeur"
+              },
+              "button": {
+                "submit": "Envoyer l'invitation",
+                "cancel": "Annuler"
+              }
+            },
+            "validation": {
+              "first_name": {
+                "required": "Le prénom est une valeur requise",
+                "min": "Le prénom doit comporter au moins 2 caractères."
+              },
+              "last_name": {
+                "required": "Le nom de famille est une valeur requise",
+                "min": "Le nom de famille doit comporter au moins 2 caractères."
+              },
+              "email": {
+                "required": "L'adresse e-mail est une valeur requise",
+                "invalid": "Entrez une adresse e-mail valide"
+              }
+            },
+            "notification": {
+              "success": "Modifications enregistrées!",
+              "error": "Quelque chose s'est mal passé"
+            }
+          },
+          "resend_invite": {
+            "title": "Invitation de reine?",
+            "description": "Êtes-vous sûr de vouloir envoyer un rappel à ce directeur?",
+            "form": {
+              "button": {
+                "submit": "Invitation de renvoi",
+                "cancel": "Annuler"
+              }
+            },
+            "notification": {
+              "success": "Invitez le ressentiment!",
+              "error": "Quelque chose s'est mal passé"
+            }
+          },
+          "cancel_invite": {
+            "title": "Annuler l'invitation?",
+            "description": "Êtes-vous sûr de vouloir annuler cette invitation?",
+            "form": {
+              "button": {
+                "submit": "Annuler l'invitation",
+                "cancel": "Annuler"
+              }
+            },
+            "notification": {
+              "success": "Inviter annulé!",
+              "error": "Quelque chose s'est mal passé"
+            }
+          }
+        }
+      }
+    },
+
+    "personal": {
+      "title": "Paramètres personnels",
+      "profile": {
+        "title": "Profil",
+        "name": "Nom",
+        "email_address": "Adresse email",
+        "mobile_number": "Numéro de portable",
+        "button": {
+          "update": "Mettre à jour le profil"
+        },
+        "update_profile": {
+          "title": "Mettre à jour le profil",
+          "form": {
+            "first_name": {
+              "label": "Prénom",
+              "placeholder": ""
+            },
+            "last_name": {
+              "label": "Nom de famille",
+              "placeholder": ""
+            },
+            "mobile_number": {
+              "label": "Numéro de portable",
+              "placeholder": ""
+            },
+            "email_address": {
+              "label": "Adresse email",
+              "placeholder": ""
+            },
+            "button": {
+              "submit": "Enregistrer les modifications",
+              "cancel": "Annuler"
+            }
+          },
+          "validation": {
+            "first_name": {
+              "required": "Le prénom est une valeur requise",
+              "min": "Le prénom doit comporter au moins 2 caractères."
+            },
+            "last_name": {
+              "required": "Le nom de famille est une valeur requise",
+              "min": "Le nom de famille doit comporter au moins 2 caractères."
+            },
+            "email_address": {
+              "required": "L'adresse e-mail est une valeur requise",
+              "invalid": "Entrez une adresse e-mail valide"
+            },
+            "mobile_number": {
+              "required": "Le numéro de mobile est une valeur requise.",
+              "invalid": "Le numéro de mobile doit être un numéro de téléphone valide",
+              "not_supported": "Nous ne soutenons pas ce pays"
+            }
+          },
+          "notification": {
+            "success": "Modifications enregistrées!",
+            "error": "Quelque chose s'est mal passé"
+          }
+        }
+      },
+
+      "security": {
+        "title": "Sécurité",
+        "password": "Mot de passe",
+        "pin": "ÉPINGLE",
+        "button": {
+          "change_password": "Changer le mot de passe",
+          "change_pin": "Changer de broche"
+        },
+        "change_password": {
+          "title": "Changer le mot de passe",
+          "form": {
+            "current_password": {
+              "label": "Mot de passe actuel"
+            },
+            "new_password": {
+              "label": "Entrez un nouveau mot de passe"
+            },
+            "button": {
+              "submit": "Changer le mot de passe",
+              "cancel": "Annuler"
+            }
+          },
+          "validation": {
+            "current_password": {
+              "required": "Le mot de passe actuel est une valeur requise",
+              "min": "Le mot de passe actuel doit comporter au moins 2 caractères."
+            },
+            "new_password": {
+              "required": "Le nouveau mot de passe est une valeur requise",
+              "min": "Le nouveau mot de passe doit comporter au moins 2 caractères.",
+              "number": "Le nouveau mot de passe doit contenir au moins un numéro.",
+              "case": "Le nouveau mot de passe doit contenir à la fois des lettres en majuscules et en minuscules.",
+              "special_character": "Le nouveau mot de passe doit contenir au moins un caractère spécial."
+            }
+          },
+          "notification": {
+            "success": "Modifications enregistrées!",
+            "error": "Quelque chose s'est mal passé"
+          }
+        },
+        "change_pin": {
+          "title": "Changer de broche",
+
+          "form": {
+            "current_pin": {
+              "label": "Épingle",
+              "forgot_pin_link": "Code PIN oublié ? Réinitialiser"
+            },
+            "new_pin": {
+              "label": "Nouvelle épingle"
+            },
+            "confirm_new_pin": {
+              "label": "Confirmer la nouvelle épingle"
+            },
+            "button": {
+              "submit": "Changer de broche",
+              "cancel": "Annuler"
+            }
+          },
+          "validation": {
+            "current_pin": {
+              "required": "La broche actuelle est une valeur requise"
+            },
+            "new_pin": {
+              "required": "La nouvelle broche est une valeur requise"
+            },
+            "confirm_new_pin": {
+              "required": "Confirmer que la nouvelle broche est une valeur requise",
+              "no_match": "La broche ne correspond pas"
+            }
+          },
+          "notification": {
+            "success": "Modifications enregistrées!",
+            "error": "Quelque chose s'est mal passé"
+          }
+        },
+        "reset_pin": {
+          "title": "Réinitialiser la broche",
+          "description": "Entrez le code PIN à 6 chiffres que nous avons envoyé à {email}",
+
+          "form": {
+            "new_pin": {
+              "label": "Nouvelle épingle"
+            },
+            "button": {
+              "submit": "Réinitialiser la broche",
+              "cancel": "Annuler"
+            }
+          },
+          "validation": {
+            "new_pin": {
+              "required": "La nouvelle broche est une valeur requise"
+            }
+          },
+          "notification": {
+            "success": "Modifications enregistrées!",
+            "error": "Quelque chose s'est mal passé"
+          }
+        }
+      }
+    },
+
+    "business_verification": {
+      "title": "Vérifiez votre entreprise",
+      "description": "Complétez votre KYB pour activer les transactions sur Brydge.",
+      "button": {
+        "cancel": "Faites cela plus tard",
+        "back": "Dos",
+        "get_started": "Commencer"
+      },
+      "steps": {
+        "business_type": {
+          "title": "Type d'entreprise",
+          "description": "Type d'entreprise et d'industrie"
+        },
+        "business_address": {
+          "title": "Adresse professionnelle",
+          "description": "Emplacement de votre entreprise"
+        },
+        "business_details": {
+          "title": "Détails commerciaux",
+          "description": "Nom des affaires, documents pertinents"
+        },
+        "ownership_details": {
+          "title": "Détails de propriété",
+          "description": "Détails du propriétaire / directeur de l'entreprise"
+        },
+        "bank_account": {
+          "title": "Liez votre compte bancaire",
+          "description": "Vos coordonnées bancaires"
+        },
+        "review_finish": {
+          "title": "Examiner et terminer"
+        }
+      },
+      "business_address": {
+        "title": "Vérifiez l'emplacement de votre entreprise",
+        "description": "Fournir l'emplacement et le pays de votre entreprise",
+        "form": {
+          "country": {
+            "label": "Pays",
+            "placeholder": "Pays de sélection"
+          },
+          "street": {
+            "label": "Rue",
+            "placeholder": ""
+          },
+          "house": {
+            "label": "Maison no.",
+            "placeholder": ""
+          },
+          "city": {
+            "label": "Ville",
+            "placeholder": "Entrer dans la ville"
+          },
+          "state": {
+            "label": "État",
+            "placeholder": "Ville sélectionnée"
+          },
+          "zip": {
+            "label": "Code postal",
+            "placeholder": ""
+          },
+          "button": {
+            "submit": "Suivant",
+            "cancel": "Dos"
+          }
+        },
+        "validation": {
+          "country": {
+            "required": "Le pays est une valeur requise",
+            "min": "Le pays doit comporter au moins 2 caractères."
+          },
+          "street": {
+            "required": "La rue est une valeur requise",
+            "min": "La rue doit contenir au moins 2 caractères."
+          },
+          "house": {
+            "required": "Le numéro de maison est une valeur requise",
+            "min": "Le numéro de maison doit comporter au moins 2 caractères."
+          },
+          "city": {
+            "required": "La ville est une valeur requise",
+            "min": "La ville doit contenir au moins 2 personnages."
+          },
+          "state": {
+            "required": "L'état est une valeur requise",
+            "min": "L'état doit comporter au moins 2 caractères."
+          },
+          "zip": {
+            "required": "Le code postal est une valeur requise",
+            "min": "Le code postal doit comporter au moins 2 caractères."
+          }
+        },
+        "notification": {
+          "success": "Succès!",
+          "error": "Quelque chose s'est mal passé"
+        }
+      },
+      "business_details": {
+        "title": "Vérifiez les détails de votre entreprise",
+        "description": "Nom de votre entreprise et documents de vos légaux.",
+        "form": {
+          "business_name": {
+            "label": "Nom d'entreprise",
+            "placeholder": "Entrez le nom de l'entreprise"
+          },
+          "certificate": {
+            "label": "Téléchargez votre certificat commercial de la Commission des affaires d'entreprise (CAC)",
+            "placeholder": ""
+          },
+          "reg_number": {
+            "label": "Numéro d'enregistrement",
+            "placeholder": "",
+            "hint": "Comme il apparaît sur le document."
+          },
+          "tin": {
+            "label": "Numéro d'identification fiscale",
+            "placeholder": ""
+          },
+          "mou": {
+            "label": "Mémorandum de compréhension (Mermat)",
+            "placeholder": ""
+          },
+          "status_report": {
+            "label": "Rapport sur l'état",
+            "placeholder": ""
+          },
+          "utility": {
+            "label": "Facture de services publics",
+            "placeholder": "Sélectionner le type préféré"
+          },
+          "button": {
+            "submit": "Suivant",
+            "cancel": "Dos"
+          }
+        },
+        "validation": {
+          "business_name": {
+            "required": "Le nom de l'entreprise est une valeur requise",
+            "min": "Le nom de l'entreprise doit comporter au moins 2 caractères."
+          },
+          "certificate": {
+            "required": "Le certificat est une valeur requise",
+            "min": "Le certificat doit comporter au moins 2 caractères."
+          },
+          "reg_number": {
+            "required": "Le numéro d'enregistrement est une valeur requise",
+            "min": "Le numéro d'enregistrement doit comporter au moins 2 caractères."
+          },
+          "tin": {
+            "required": "Le numéro d'identification fiscale est une valeur requise",
+            "min": "Le numéro d'identification fiscale doit comporter au moins 2 caractères."
+          },
+          "mou": {
+            "required": "Le protocole d'accord est une valeur requise",
+            "min": "Le mémorandum de compréhension doit comporter au moins 2 caractères."
+          },
+          "status_report": {
+            "required": "Le rapport d'état est une valeur requise",
+            "min": "Le rapport d'état doit comporter au moins 2 caractères."
+          },
+          "utility": {
+            "required": "La facture utiilty est une valeur requise",
+            "min": "UTIILTY Bill doit comporter au moins 2 caractères."
+          }
+        },
+        "notification": {
+          "success": "Succès!",
+          "error": "Quelque chose s'est mal passé"
+        }
+      },
+      "ownership_details": {
+        "title": "Vérifiez vos informations de propriété",
+        "description": "Brydge collecte ces informations pour vérifier l'identité du propriétaire et publier des comptes virtuels.",
+        "radio_option": {
+          "label": "Avez-vous des détails sur le directeur de cette entreprise, par exemple BVN, documents d'identification, date de naissance, etc.?",
+          "yes": "Oui",
+          "no": "Non"
+        },
+        "details_exist": {
+          "form": {
+            "first_name": {
+              "label": "Prénom",
+              "placeholder": "Entrez le prénom du réalisateur"
+            },
+            "last_name": {
+              "label": "Nom de famille",
+              "placeholder": "Entrez le nom de famille du réalisateur",
+              "hint": "Entrez votre nom exactement tel qu'il est dans vos moyens d'identification délivrés par le gouvernement enregistré."
+            },
+            "mobile_number": {
+              "label": "Numéro de portable",
+              "placeholder": ""
+            },
+            "email": {
+              "label": "Adresse email",
+              "placeholder": "Entrez l'adresse e-mail du directeur"
+            },
+            "dob": {
+              "label": "Date de naissance",
+              "placeholder": "Dd / mm / yyyy"
+            },
+            "gender": {
+              "label": "Sexe (facultatif)",
+              "placeholder": "Sélectionner le sexe"
+            },
+            "nationality": {
+              "label": "Nationalité",
+              "placeholder": "Veuillez spécifier"
+            },
+            "id": {
+              "label": "Document d'identité",
+              "placeholder": "Sélectionner le type préféré"
+            },
+            "id_front": {
+              "label": "Front d'identité",
+              "placeholder": ""
+            },
+            "id_back": {
+              "label": "Arrière de l'identité",
+              "placeholder": ""
+            },
+            "id_number": {
+              "label": "Numéro d'identification",
+              "placeholder": "Entrez le numéro d'identification du document téléchargé",
+              "hint": "Comme il apparaît sur le document."
+            },
+            "bvn": {
+              "label": "Numéro de vérification bancaire (BVN)",
+              "placeholder": "Entrez le BVN du réalisateur",
+              "hint": "Nous avons besoin de votre BVN pour vous offrir un portefeuille sur Brydge.",
+              "info": "Vous ne vous souvenez pas de votre BVN? "
+            },
+            "button": {
+              "submit": "Suivant",
+              "cancel": "Dos"
+            }
+          },
+          "validation": {
+            "first_name": {
+              "required": "Le prénom est une valeur requise",
+              "min": "Le prénom doit comporter au moins 2 caractères."
+            },
+            "last_name": {
+              "required": "Le nom de famille est une valeur requise",
+              "min": "Le nom de famille doit comporter au moins 2 caractères."
+            },
+            "mobile_number": {
+              "required": "Le numéro de mobile est une valeur requise.",
+              "invalid": "Le numéro de mobile doit être un numéro de téléphone valide",
+              "not_supported": "Nous ne soutenons pas ce pays"
+            },
+            "email": {
+              "required": "L'adresse e-mail est une valeur requise",
+              "invalid": "Entrez une adresse e-mail valide"
+            },
+            "dob": {
+              "required": "La date de naissance est une valeur requise",
+              "min": "La date de naissance doit comporter au moins 2 caractères."
+            },
+            "gender": {
+              "required": "Le sexe est une valeur requise",
+              "min": "Le genre doit comporter au moins 2 caractères."
+            },
+            "nationality": {
+              "required": "La nationalité est une valeur requise",
+              "min": "La nationalité doit comporter au moins 2 caractères."
+            },
+            "id": {
+              "required": "L'ID est une valeur requise",
+              "min": "Id doit comporter au moins 2 caractères."
+            },
+            "id_front": {
+              "required": "L'avant de l'ID est une valeur requise",
+              "min": "L'avant de l'id doit comporter au moins 2 caractères."
+            },
+            "id_back": {
+              "required": "L'arrière de l'ID est une valeur requise",
+              "min": "L'arrière de l'identification doit comporter au moins 2 caractères."
+            },
+            "id_number": {
+              "required": "Le numéro d'identification est une valeur requise",
+              "min": "Le numéro d'identification doit comporter au moins 2 caractères."
+            },
+            "bvn": {
+              "required": "BVN est une valeur requise",
+              "min": "BVN doit comporter au moins 2 caractères."
+            }
+          },
+          "notification": {
+            "success": "Succès!",
+            "error": "Quelque chose s'est mal passé"
+          }
+        },
+        "invite_director": {
+          "title": "Directeur d'invitation",
+          "description": "Les administrateurs doivent détenir d'au moins 20% dans l'entreprise.",
+          "prompt_invite": "Votre entreprise compte-t-elle d'autres administrateurs? Utilisez le bouton ci-dessous pour les inviter à rejoindre l'équipe et mettre à jour leurs informations.",
+          "form": {
+            "first_name": {
+              "label": "Prénom",
+              "placeholder": ""
+            },
+            "last_name": {
+              "label": "Nom de famille",
+              "placeholder": ""
+            },
+            "email": {
+              "label": "Adresse email",
+              "placeholder": ""
+            },
+            "button": {
+              "submit": "Envoyer l'invitation",
+              "cancel": "Annuler l'invitation",
+              "more": "Inviter plus"
+            }
+          },
+          "validation": {
+            "first_name": {
+              "required": "Le prénom est une valeur requise",
+              "min": "Le prénom doit comporter au moins 2 caractères."
+            },
+            "last_name": {
+              "required": "Le nom de famille est une valeur requise",
+              "min": "Le nom de famille doit comporter au moins 2 caractères."
+            },
+            "email": {
+              "required": "L'adresse e-mail est une valeur requise",
+              "invalid": "Entrez une adresse e-mail valide"
+            }
+          },
+          "button": {
+            "cancel_invite": "Annuler l'invitation"
+          },
+          "notification": {
+            "success": "Modifications enregistrées!",
+            "error": "Quelque chose s'est mal passé"
+          }
+        }
+      },
+      "bank_account": {
+        "title": "Liez votre compte bancaire",
+        "description": "Ajoutez votre compte bancaire existant à Brydge.",
+        "button": {
+          "link": "Liez votre compte bancaire",
+          "skip": "Sauter pour l'instant",
+          "back": "Dos",
+          "next": "Suivant"
+        }
+      },
+      "review_finish": {
+        "title": "Revoir et terminer",
+        "description": "Vous êtes presque prêt à commencer avec Brydge. ",
+        "business_details": {
+          "title": "Détails commerciaux",
+          "business_name": "Nom d'entreprise",
+          "role": "Rôle",
+          "industry": "Industrie",
+          "address": "Adresse",
+          "others": "Autres informations fournies"
+        },
+        "ownership_details": {
+          "title": "Détails de propriété",
+          "business_representative": "Représentant commercial",
+          "born": "Né",
+          "others": "Autres informations fournies",
+          "bvn": "BVN",
+          "phone": "Téléphone",
+          "nationality": "Nationalité"
+        },
+        "bank_details": {
+          "title": "Détails de la banque",
+          "account_number": "Numéro de compte"
+        },
+        "button": {
+          "back": "Dos",
+          "submit": "Convenir et soumettre"
+        }
+      },
+      "awaiting_approval": {
+        "title": "En attente d'approbation",
+        "description": "Vos documents ont été soumis et votre compte attend maintenant l'approbation. ",
+        "button": {
+          "submit": "D'accord, je l'ai."
+        }
+      }
+    }
+  }
+}
